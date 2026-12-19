@@ -1,0 +1,10 @@
+health True
+learning_profile True
+direct True
+architect_generation True
+architect_saved True
+manual_team True
+manual_fast True
+manual_followup False
+manual_deep True
+room_reopened True

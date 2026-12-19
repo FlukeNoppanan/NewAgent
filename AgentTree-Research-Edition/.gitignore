@@ -1,0 +1,6 @@
+.env
+**/.venv/
+**/node_modules/
+**/__pycache__/
+studio/frontend/dist/
+research/results/

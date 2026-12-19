@@ -1,0 +1,7 @@
+ARG FRONTEND_BASE=nginx:alpine
+FROM ${FRONTEND_BASE}
+RUN rm -rf /usr/share/nginx/html/* /etc/nginx/conf.d/*
+COPY studio/frontend/dist/ /usr/share/nginx/html/
+COPY ops/nginx.conf /etc/nginx/conf.d/default.conf
+ENTRYPOINT ["nginx"]
+CMD ["-g", "daemon off;"]

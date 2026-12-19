@@ -1,0 +1,4796 @@
+[
+  {
+    "component": "core",
+    "path": "src/agenttree/__init__.py",
+    "sha256": "f852ec3857d4049c1fa38982a27ff01a1e8dd0afc7de1f65f0e66c6b450a6649",
+    "size": 430
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/agents/__init__.py",
+    "sha256": "3ab080c6b4e9cb6f0c8a94c7146e98b773d2e51dd6a80f0b8fd2d8831e028681",
+    "size": 320
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/agents/base.py",
+    "sha256": "bc0c2844e8f66520ad15343286edb210568c7d12319aca2aee41dccc8f168098",
+    "size": 642
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/agents/manager.py",
+    "sha256": "85c305e1b36d2bd4ac87de5f2f062296f11af32dacb20fab06c93f8cb4b17632",
+    "size": 1416
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/agents/root.py",
+    "sha256": "84d86bea633f60f12754d02b68c6f0767d074787a1e9217859c2164772a88425",
+    "size": 186
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/agents/specialist.py",
+    "sha256": "4c57df66b7d52ac88257cb88ff53c48f4375e3e367fdf6ad9d1ad393da01b24b",
+    "size": 195
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/config.py",
+    "sha256": "7ebfdc84bb1f63dbadee037035c7961663de7f3271b4d2ae5eb2155513b3ea90",
+    "size": 3958
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/__init__.py",
+    "sha256": "6f9a167f1323ab72085ffa65ef0eae54077e61202206649f734ab5a20c1c5d73",
+    "size": 3218
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/artifact_store.py",
+    "sha256": "5ddb1e99539381bc9ea9dcb67d94084e529a6e2b7f90e3de07ab9561d448c7a8",
+    "size": 8628
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/artifacts.py",
+    "sha256": "d4646f9c43d052815c4f5f99a47970d0bb93b7e88bb34cdc539cc9434cffcfa2",
+    "size": 17942
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/candidates.py",
+    "sha256": "24ace1d8ead2f48a7791e02fc6efa861beb4ad9ddc28d5822e261c8f1899e268",
+    "size": 4716
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/collaboration.py",
+    "sha256": "bdd35537ecf65113eb5702a5d9157c669bbcaa59fc6925030845e8f951803aad",
+    "size": 21808
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/context_manager.py",
+    "sha256": "03172d09beb8f93ddeee6ae53a1205177070ae67914d67f089017f3a0fcf0ca7",
+    "size": 30558
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/decision_contracts.py",
+    "sha256": "4fa42edc9b7e1b78d16f31cb539e375a703dcbcfb55b2d8d86cd863ebea7e0a3",
+    "size": 4433
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/decomposition.py",
+    "sha256": "9fa64cab38c8de6ef6408200bc96e754eb8f2710263f12999ed397adc7269404",
+    "size": 11325
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/dependencies.py",
+    "sha256": "dfcef8fa88b40b850e5043367bef1dcc1fa64cae46d4e944fbb945cd47a5152c",
+    "size": 10230
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/execution.py",
+    "sha256": "2e561d0f18c48e48c399c03bbec1b1049f8c178d1cdf67a93f12d9ef25d21e97",
+    "size": 9343
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/execution_codec.py",
+    "sha256": "23e43888959bc00a55acebee734147e0b1dd8e8ca3d9bca1716e0a6f6aa0699a",
+    "size": 7459
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/execution_control.py",
+    "sha256": "853b585a3317300ed33187d6313f41a21acf3507ecebbb5bd7c235189089d0f6",
+    "size": 1908
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/execution_runtime.py",
+    "sha256": "5fec52f0adb4ab14ad17d08f494233e6bd1cc95f8a2c3d6987ed7f87c663e725",
+    "size": 44656
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/execution_store.py",
+    "sha256": "e29664a1ea92954905295fb837ddd3b0cf6675984c28f8cccca422f0b7966461",
+    "size": 35030
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/external_calls.py",
+    "sha256": "c4c52b0ffbb333a564ba0be604d0f6c0994a70d9513e6be06e0f75af768a24e7",
+    "size": 3224
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/final_review.py",
+    "sha256": "f1b14db9cf9ba7a1d0236c005eb0083da5823e9f78a8c22751da0c0239525ec6",
+    "size": 8118
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/live_output.py",
+    "sha256": "fc43eef6264bc1bd07396c78c755e1e22ad7ff2fd05e9046286fea5d66474939",
+    "size": 4369
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/manager_output.py",
+    "sha256": "2d4e0d34361efce7a924c79dec03ae4c2cab3e52416df5d6ae57cf9c18575187",
+    "size": 3173
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/model_recovery.py",
+    "sha256": "29019f07d06610ef1b3ebd41726bce545b16df3b00b7507188e9480d7ebc0f8b",
+    "size": 4780
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/operation_journal.py",
+    "sha256": "a66a7a4bf76ba1dee5f8ee626b25757f47a1e777e2fb57a19fd84b28c35ebd40",
+    "size": 9378
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/planning_context.py",
+    "sha256": "23e5aea8c72ae8c69d14082e9df987215004280d8e5d40b4dfdc2b49de1b3716",
+    "size": 1425
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/provider_routing.py",
+    "sha256": "32a31f9e05ad960bdb10d99639a681cd5420b3acc8ea7c7a17d9182cd01bf2e6",
+    "size": 743
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/result_integrity.py",
+    "sha256": "63012e5c7e6c0dfbdb7eeec0f1940bf1eadb523b6ea57c3d020556dca523b99b",
+    "size": 2269
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/review.py",
+    "sha256": "b2d124c30d6bf0cbe4097c418ec1d477db8d81954b6831871a99b46ad6a698c8",
+    "size": 5584
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/review_context.py",
+    "sha256": "e46749ffd05c0afc0c3a31a7de92af0b2ca9c2c9658233945d312186e0998eaf",
+    "size": 3071
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/root.py",
+    "sha256": "72b6fd1a3be618c1bee92d51a99ab65fce617c423bb8a1c5dbc2a7733b0aa8f9",
+    "size": 11127
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/routing.py",
+    "sha256": "73f9b9c3864c5c4bdf7734639e99a3dfbeb121fde7e59f009a021925c8cb00f4",
+    "size": 4239
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/state.py",
+    "sha256": "8f56723db316116395d9aeece7d0258d1b049e76cbf0a62296d09668a44adc4c",
+    "size": 9188
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/structured_output.py",
+    "sha256": "7d4e16a55a95102a5b83fe4b461bc60f5ca35cb42abd010a66fea621d75a25ff",
+    "size": 32541
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/time_budget.py",
+    "sha256": "74a06879e52d8cb76ba702174d3d8557aa421f6a53e8e055afe5b38eaaf7f591",
+    "size": 3073
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/triage.py",
+    "sha256": "23dd7a6909dfb3ff7c1dc3925ffdecff41eaf5611d19c308ac93761b8da5a767",
+    "size": 10009
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/core/usage.py",
+    "sha256": "1ff0a2d7476ccd7761437fabc3f5622ab44ac4236b756e1e1537d358faac9b90",
+    "size": 1469
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/exceptions.py",
+    "sha256": "ec96a8485ce621f95cc1c5925b6c891a078f516109fffeddad6e5feb3d678a65",
+    "size": 793
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/framework.py",
+    "sha256": "e300b43635612a555b8854795c4b8bbbb4af84fcb89d9f62dbe5e95c3e485edd",
+    "size": 28306
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/models/__init__.py",
+    "sha256": "498c2ac94f602b07bb3d42540d324e41d6220fbc181bf4ba190140a6461ae0a0",
+    "size": 1186
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/models/artifact.py",
+    "sha256": "5689205995c7b96f536f3fbef18fd068ed8f959e00dc06a969096366b4de31a4",
+    "size": 2009
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/models/collaboration.py",
+    "sha256": "5b01e5c81a68d98824e7e1286ac899798c02cadf0afb7d7ea17806beb5050a8e",
+    "size": 8196
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/models/execution.py",
+    "sha256": "5092164fc953a3e465fc81c9265beff6475b9814ed79dc00b079a2fe9411a481",
+    "size": 5847
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/models/result.py",
+    "sha256": "b535103849add5ba70d53d9b7891d6fc159d96346237e00ef8451088e6f74b48",
+    "size": 759
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/models/state.py",
+    "sha256": "533a0561126c4398ea88c3266d99f9e8756e3e71d53be0d49b5b5c066c3244f0",
+    "size": 6568
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/models/subtask.py",
+    "sha256": "ddc5484bbf83bc806d5d9b9e6fb2c040a0435c237ba2d0a1a94eec71664c27b8",
+    "size": 2672
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/models/task.py",
+    "sha256": "c0557500e00371937e46822ea7f3ce72adc81318caad53536f5b09aa356e500b",
+    "size": 1399
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/models/triage.py",
+    "sha256": "d93587d1b0ddb5ed0c3e9f61bc0a6dc53353a34053fcfaff53ed60a7a4f5d995",
+    "size": 604
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/__init__.py",
+    "sha256": "d6767262b6e14fb93dc4b01bed10822c3d93ea668ccfa184a89885bcc62224b6",
+    "size": 1141
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/backends/__init__.py",
+    "sha256": "ab8accb297367b370ba1212c7245f9adc25e838c8953c9a063856bc816133735",
+    "size": 714
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/backends/base.py",
+    "sha256": "f2a3e8f99ce60466a9fbc2990ada3d0b7575612cfaf7e48873cae58e9d173a1a",
+    "size": 536
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/backends/context.py",
+    "sha256": "5ddd6a16af2d0bacf946c0a07a2de9ce29f6e8cb4bafa70205bfe684cbc65133",
+    "size": 34863
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/backends/errors.py",
+    "sha256": "4da38d702c45f23db80227d59b0eb208246ab49640bd7cb2c60f6d8d1c2c4a8a",
+    "size": 291
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/backends/langgraph.py",
+    "sha256": "e750f354762cf18e2eb029df0303f3091039ba9c7eaa1134c4479df231caa6d7",
+    "size": 3063
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/backends/sequential.py",
+    "sha256": "fc80b2782d613e9035b6edf25f87f962a9ca32812a9771201678e4c430cfe4ba",
+    "size": 948
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/delivery.py",
+    "sha256": "ad027d0febf701b88f98b56cc5ab1e7a9829d103ef37d868fc223b25fa182037",
+    "size": 18691
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/engine.py",
+    "sha256": "84d9324f1bb0d117ed7d51adf0513e1f5dbb13c35dd6ece1de70a4638cddc196",
+    "size": 71430
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/orchestration/models.py",
+    "sha256": "571dabc10978c60447d26289e162133335d7fd5ea9240c8594ad6c9e50d9398d",
+    "size": 6752
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/__init__.py",
+    "sha256": "c8b13dc217c95b8157d79d925f97bd50d2117e16564aa590e391bd6f628eb4b8",
+    "size": 2335
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/_adapter.py",
+    "sha256": "8b31849b4b02eba0643b0d7275345689b73c44c8b85d5f71cb0f38cc4bddc02f",
+    "size": 9103
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/base.py",
+    "sha256": "a1899b1e690ac067df79f9542f32251b19e752d4e5be668f83fa5f07ad1f8851",
+    "size": 3019
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/cerebras.py",
+    "sha256": "e9b8929ac06a2d033fdeb8b405f041bf7e64b54520395130bdddfb4585485eac",
+    "size": 2602
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/compatible.py",
+    "sha256": "16e04a0cb89cc6dc9599d159528230666a502fd2b22b620b3c6ed8d38edb83b4",
+    "size": 27950
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/exceptions.py",
+    "sha256": "1f4b33d9982c8b6d9ef10eb1d4c82d8f2b075ff4fe450d65aab3005492e16229",
+    "size": 6400
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/factory.py",
+    "sha256": "a37d49a84408cc162075f819c8644be456ad53c84a6a5823435b46830fd463c3",
+    "size": 1171
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/gemini.py",
+    "sha256": "6fd6c527cfa4c60c4610bd2b7423c0d17585494f963d0b9da7b2e6254fef161d",
+    "size": 14468
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/groq.py",
+    "sha256": "82aee9fe0950a93c8bb46abeeee07a0bfc64efd2f8d0689263f8d054c4ccbb7b",
+    "size": 858
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/mock.py",
+    "sha256": "ca4decf79cc71043ad25b3667b847b2687c3dadc7d8fe0745a00ef47048258ae",
+    "size": 2432
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/models.py",
+    "sha256": "749de3da1dea3ad0aabad564d806b8f1e59af3d102bce9f8ba150a7c072294e5",
+    "size": 3998
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/ollama.py",
+    "sha256": "6f8137768370b56ed4f451eddddbf42815b0fdf7d6db2d5823f56cd34b3be30b",
+    "size": 9707
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/openai.py",
+    "sha256": "3ff877b686f102f0ae61f5e60aa5c7908d1351a96b29f0279bbf4adab66b180f",
+    "size": 9784
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/openrouter.py",
+    "sha256": "864f806247bdae3cd1a39aebc866f04a07c19d9210ee4031fce3d530af3a50a3",
+    "size": 967
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/registry.py",
+    "sha256": "758672d589ce9023a93be6ee803333656c87397f07b3a9f550632342c395751a",
+    "size": 2149
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/token_budget.py",
+    "sha256": "787f9a9d2b5589094327c6a4f3229d2579bcfc052a29a51cdd11dc46ae1dfa11",
+    "size": 6028
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/traffic.py",
+    "sha256": "a2bc55272afa0143936c71192d10263628088d358f291da0a57382c3ed3e3c8d",
+    "size": 33369
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/traffic_budget.py",
+    "sha256": "5af31269e60f8a82ab80f1d4c6d4a50bf85f4414d25c1f7331f1bc18a2e1ab3b",
+    "size": 3534
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/providers/traffic_failure.py",
+    "sha256": "321015369d377091dfe4dd610629a4ac37f635ff8a2624bc95a59a123049c141",
+    "size": 10016
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/py.typed",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "size": 1
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/registry/__init__.py",
+    "sha256": "6f63f938fef22ead5ef4644a44f543f8cec8409c0fc6c4453da774b072e1f065",
+    "size": 152
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/registry/capability.py",
+    "sha256": "bce923ad504aaf75b1f5de889ef8dbd6739459651c10a71bddece772e23b9311",
+    "size": 5461
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/__init__.py",
+    "sha256": "c5d0b41c1db59214aef8ef581f4eeb41a060fb6f27f8a08a45859378eca46ceb",
+    "size": 789
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/base.py",
+    "sha256": "e4d63b5ce84c2ed84252b4086585738453301d8eb502ceb97fa0ef7d03d25842",
+    "size": 4322
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/bindings.py",
+    "sha256": "175e8e8284f2bfe2f8cfcb0eb93f1c2927c66cea93741742658fa051d6c01827",
+    "size": 2789
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/execution.py",
+    "sha256": "b6b7cc3077147501d2b2febad67e9b2cbfcf3a96d81ef286cce5c816fd67e87a",
+    "size": 4920
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/function.py",
+    "sha256": "81d1794ec740d1915b4eb8d8d40dafce28b9640b213240ada7ab034313ef4b69",
+    "size": 5403
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/__init__.py",
+    "sha256": "c507042b57d73465b459c68bf9c6318ca3f7c5965607c98eb494e7707918d4b4",
+    "size": 981
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/base.py",
+    "sha256": "e3b97f14f23bc8d049ab13da08d7f3cdb0f7ac08e33fc26052920a9fcf75988f",
+    "size": 1423
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/discovery.py",
+    "sha256": "6ca605535df68860a1598db23ce1cc377b12cb6d24fb85f944d5f1dcbb522cda",
+    "size": 3301
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/exceptions.py",
+    "sha256": "7889ee91d51b6e3fa6904564b511b11fd27a6e123b950b6dd4dfb36406f29e8f",
+    "size": 655
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/mock.py",
+    "sha256": "e0758255eaf92d829805d6bbe479fef8224f52da2ab96f36f1bb10349723b50c",
+    "size": 3427
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/models.py",
+    "sha256": "1fbdc93d56b618b7f1a405e4a556874ba04e148eb0ed447eb180d68c151f8f6f",
+    "size": 2548
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/tool.py",
+    "sha256": "b5c5a0c713a2edec81cd13ceb713a2a20e7634863439d32b33fdadfcba3f8a61",
+    "size": 6096
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/transports/__init__.py",
+    "sha256": "5de2dfd46bf9f568fb8a13367fbe00cabfc2480f0ad0bbbf6612ea76d04e7985",
+    "size": 260
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/transports/_normalization.py",
+    "sha256": "f4be1664ab42356524104e4c3c50a36fab854072b5d98a6d442535b7b1f85e95",
+    "size": 1613
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/transports/_sync.py",
+    "sha256": "151a0ac09b7dc90bbb793a5a2fb6d69cd9796c11fb2b72ecaabb33d7551e3dfc",
+    "size": 10200
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/transports/stdio.py",
+    "sha256": "5705227b0e7a6078ed46f30d0e383d310c08a265730af2e1275b661f2093e22f",
+    "size": 2517
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/mcp/transports/streamable_http.py",
+    "sha256": "7e57f9d06631ca9c671a1fe99efd9977936e9c6c9e6ca9b0a3ed8a1256ef9588",
+    "size": 2717
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/models.py",
+    "sha256": "b54c28f6805953d565c9f9f75abab59476c63d39886391ce5833a5489485d4df",
+    "size": 1886
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/registry.py",
+    "sha256": "2d77c35c921cfe19b59f65fe26f2eb02c4f70ac6a8205dca8f74d656d44cd463",
+    "size": 2943
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tools/runtime.py",
+    "sha256": "92c2a250eef8c16aba647e3ea7bd3642ce67e10421b98a00554c12009647ada7",
+    "size": 39286
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tracing/__init__.py",
+    "sha256": "ed6cd0671e2790741ac83136483c57ea08e6109bcb075610b2f2cb2e88039ad4",
+    "size": 138
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree/tracing/events.py",
+    "sha256": "8d5615e0aeb027a627d35ea7ecbf74090f61b3d27aecb7592209c6a2597d4410",
+    "size": 3052
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree.egg-info/PKG-INFO",
+    "sha256": "b7e80c647f3b370b5ff81178cff16ceb212ee6d4e31dccf043922ba8a8fcd890",
+    "size": 11855
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree.egg-info/SOURCES.txt",
+    "sha256": "a5bdd325aae9a4bc3e9554efef025ae1b8a440e7cfebce123eae5b5e672ffd1d",
+    "size": 6641
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree.egg-info/dependency_links.txt",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "size": 1
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree.egg-info/requires.txt",
+    "sha256": "18ecf3554fc48caacf43d4d92b33d9b5804f2d9ea26b1e14051839dcd1bd91a8",
+    "size": 223
+  },
+  {
+    "component": "core",
+    "path": "src/agenttree.egg-info/top_level.txt",
+    "sha256": "4878e42afd39e97f8dfeedec043d0c81cbe466410ee2689c4d87ac4ca6723263",
+    "size": 10
+  },
+  {
+    "component": "core",
+    "path": "tests/__init__.py",
+    "sha256": "0c019af5e34100256a5c647bc93025ce4d42e5bbcab0b711369408412cbf22d9",
+    "size": 28
+  },
+  {
+    "component": "core",
+    "path": "tests/fixtures/mcp_test_server.py",
+    "sha256": "380bb1a128a21c045242d0026b254ea3c3136f166986e4eec8696b8d6a67862d",
+    "size": 964
+  },
+  {
+    "component": "core",
+    "path": "tests/fixtures/runtime-delivery-handoff.json",
+    "sha256": "6659e154c090eef1d7c65564e5122f4796e74f69c036e4373ff5b4c3dd5fa840",
+    "size": 852
+  },
+  {
+    "component": "core",
+    "path": "tests/test_adaptive_token_budget.py",
+    "sha256": "49d8965f72ab596122faa4a82ded504a82b2e789995fba8505c08b06bd7c16ab",
+    "size": 6273
+  },
+  {
+    "component": "core",
+    "path": "tests/test_agents.py",
+    "sha256": "1c87a5e591fc3c0df8f11f73ed490c4a89f68858e62e0aeba6977a1e69d1ce3b",
+    "size": 4309
+  },
+  {
+    "component": "core",
+    "path": "tests/test_artifact_argument_policy.py",
+    "sha256": "0494c78dd13ed931557cbd5579589f93fd28778fd1629bb223f58ec66c4aaafd",
+    "size": 9358
+  },
+  {
+    "component": "core",
+    "path": "tests/test_artifacts.py",
+    "sha256": "761aea9a40abffe4685ca38fea219564a49021b9277aed7e103b25b2c168a1fd",
+    "size": 12765
+  },
+  {
+    "component": "core",
+    "path": "tests/test_backends.py",
+    "sha256": "751b0b2aa7cd2cb99ea46b9b5a8bc76f736791889711b21acfc227ffe689c595",
+    "size": 15295
+  },
+  {
+    "component": "core",
+    "path": "tests/test_certification_regressions.py",
+    "sha256": "be20597c17858eb9b2f35246d2887e74a9a09e6e77a887dbb8137f56cbe1ba47",
+    "size": 17482
+  },
+  {
+    "component": "core",
+    "path": "tests/test_chat_deep_review.py",
+    "sha256": "a8f1d34f151e40c193f0530034a75ebab1023a35339c3010bb9ce0c38f9910dd",
+    "size": 3608
+  },
+  {
+    "component": "core",
+    "path": "tests/test_collaborative_delivery.py",
+    "sha256": "0196781716c63ea40b863f98e8d9a9249f1671966fe1d24801d65178bd02e0b8",
+    "size": 9193
+  },
+  {
+    "component": "core",
+    "path": "tests/test_compatibility_boundary.py",
+    "sha256": "f940d0a837724a042d0c9fe13d5ec6265131efb265304e0c35aed69530fc84ca",
+    "size": 4178
+  },
+  {
+    "component": "core",
+    "path": "tests/test_compatible_providers.py",
+    "sha256": "7432b6e7239591519f57aee0a3503c3b7f0d0eb81d63ebb1cde2440ff5242880",
+    "size": 12249
+  },
+  {
+    "component": "core",
+    "path": "tests/test_delegation.py",
+    "sha256": "a027ecf159f3900f9c4fe9b938b3fec38f283c1c2c05a4457d75e8dca762e5b7",
+    "size": 15902
+  },
+  {
+    "component": "core",
+    "path": "tests/test_delivery_finalization.py",
+    "sha256": "8a366e04ddef00fbf69b6e73264139c485bf1b2625d91e153e6ae477047965c1",
+    "size": 17271
+  },
+  {
+    "component": "core",
+    "path": "tests/test_evaluation.py",
+    "sha256": "52c0f6c3a053dd918cf6e8d49db23eef231abd92478dc6a41f8c7e62716ec24b",
+    "size": 7072
+  },
+  {
+    "component": "core",
+    "path": "tests/test_execution.py",
+    "sha256": "b47bb12e11e2b45024fe2bd39eb09ae39dfbd6689fa0486ff0628b46ff50573a",
+    "size": 19004
+  },
+  {
+    "component": "core",
+    "path": "tests/test_execution_runtime.py",
+    "sha256": "227705d72f8e8a80bcefdce4883bb40379540cb0bd1d213f47cece860f0816b0",
+    "size": 25060
+  },
+  {
+    "component": "core",
+    "path": "tests/test_final_review.py",
+    "sha256": "313ce33a1d5f993077d2337d075265faef07f93b7aaad023a2bde39fbf0982cf",
+    "size": 18658
+  },
+  {
+    "component": "core",
+    "path": "tests/test_framework.py",
+    "sha256": "cc6b6a22f2b74d6b2d12de3ab48609820fe9990ac527dcecf5fff077805fd9d5",
+    "size": 22509
+  },
+  {
+    "component": "core",
+    "path": "tests/test_live_output.py",
+    "sha256": "8e9beb10917e12e962cc09ec796444511db67d59cf8bfce4f8ded52b3eb52635",
+    "size": 14362
+  },
+  {
+    "component": "core",
+    "path": "tests/test_live_providers.py",
+    "sha256": "bc94c69a42297a905b8a0da10e1d5aec695ad75ec93c5d7e3ec2db1c931ff094",
+    "size": 6238
+  },
+  {
+    "component": "core",
+    "path": "tests/test_local_stabilization.py",
+    "sha256": "0f4d0c54e2c3bfcffdd5c150c9e954c0567acc7fc1d2a4f705dd866d5a82877b",
+    "size": 7324
+  },
+  {
+    "component": "core",
+    "path": "tests/test_manager_collaboration.py",
+    "sha256": "acda97b1ab18a86ae72d36968918df7a295128d7fe3a3fbc5059529d61ee925d",
+    "size": 33279
+  },
+  {
+    "component": "core",
+    "path": "tests/test_mcp.py",
+    "sha256": "cf1bca07c3960b2b71bcd3161c4787a02f4b3bbd947b7dcc2ce5eb640409cff8",
+    "size": 13835
+  },
+  {
+    "component": "core",
+    "path": "tests/test_mcp_transports.py",
+    "sha256": "044aebb810cb5804a9a49fb73932d88859ee62fa60def0ea1afc645d4d1027cc",
+    "size": 15731
+  },
+  {
+    "component": "core",
+    "path": "tests/test_model_recovery.py",
+    "sha256": "a73cead9595ebdd680fbb3188f4d6a4a740ce684768cc3ed9ca1153364a2ce54",
+    "size": 6116
+  },
+  {
+    "component": "core",
+    "path": "tests/test_models.py",
+    "sha256": "9c4df6b872a16fcefb8a1efee753bcbe5eaeffa2f410e52459d3e9f03a85de13",
+    "size": 4758
+  },
+  {
+    "component": "core",
+    "path": "tests/test_multi_provider_runtime.py",
+    "sha256": "db4ecc77b7d913434846161bb484a288a19bfd3558e0aad06ec4cd41adad9016",
+    "size": 7923
+  },
+  {
+    "component": "core",
+    "path": "tests/test_operation_journal.py",
+    "sha256": "3bdc9d965df24fdcd6d69e0e6016a2dc8d7fbb4004b085b4e5a4947acd948c11",
+    "size": 24340
+  },
+  {
+    "component": "core",
+    "path": "tests/test_orchestration.py",
+    "sha256": "2fc39a14433f823620bd6b6f4ab6de2629c41f784811b8741823e8b42919c41b",
+    "size": 10818
+  },
+  {
+    "component": "core",
+    "path": "tests/test_phase1_stabilization.py",
+    "sha256": "fd04473c553ac5d1d522e5ee31be80b5a51ff5c8e348f012971fddcd3bb9b934",
+    "size": 8612
+  },
+  {
+    "component": "core",
+    "path": "tests/test_phase61_execution.py",
+    "sha256": "c0d054aa89b3694b4e5dcf087355ac206f37411b5308e9ac2cb02b5b71f85c61",
+    "size": 4261
+  },
+  {
+    "component": "core",
+    "path": "tests/test_phase63_tool_runtime.py",
+    "sha256": "3716a2909a322e66b5d04bce448ff2114861eded05346bd0af55d9707bf2edc5",
+    "size": 7072
+  },
+  {
+    "component": "core",
+    "path": "tests/test_phase7_restart.py",
+    "sha256": "1720e8a417fb64038749f4dcd111ff74d7a11cf7ffc1dc43f42513beb2b01b66",
+    "size": 4739
+  },
+  {
+    "component": "core",
+    "path": "tests/test_protocol_execution_modes.py",
+    "sha256": "04e266bb29eed81020fd8c1333f506a34cd1cc803ff81150e3b543ff9c44a018",
+    "size": 8071
+  },
+  {
+    "component": "core",
+    "path": "tests/test_provider_adapters.py",
+    "sha256": "04167f5b031d602f2d4bb89c1564c46103c682d221eaa5c9846fffd27e4494ad",
+    "size": 13697
+  },
+  {
+    "component": "core",
+    "path": "tests/test_provider_decisions.py",
+    "sha256": "a097084fadf20cdc6f233ffa0e1918d8f8172e23cbd9f378b5d5a9242fdc00ca",
+    "size": 19636
+  },
+  {
+    "component": "core",
+    "path": "tests/test_provider_neutral_decisions.py",
+    "sha256": "caaa79eb136118ffa34d543757424e8b3a44e2f4347d65f231ec146e8f1af03d",
+    "size": 4981
+  },
+  {
+    "component": "core",
+    "path": "tests/test_provider_runtime_certification.py",
+    "sha256": "e9001b03fb4aac471167a563375a51e73af8af2b3a135a99912ccec1c63ce260",
+    "size": 3034
+  },
+  {
+    "component": "core",
+    "path": "tests/test_provider_streaming.py",
+    "sha256": "a0ed2ad5d5f3292fbaf696579225460846ed1b86014711f986b70cbb7a5ce16f",
+    "size": 5340
+  },
+  {
+    "component": "core",
+    "path": "tests/test_provider_traffic.py",
+    "sha256": "f9a7e657c84980f8b3a866116b851f5be988df144e1fc7ecea10bfde8d11204e",
+    "size": 18438
+  },
+  {
+    "component": "core",
+    "path": "tests/test_providers.py",
+    "sha256": "820e35bb8f231b1bc9716fc8292d7b7271e7443facbc66b320dcbc1dbe87499d",
+    "size": 7434
+  },
+  {
+    "component": "core",
+    "path": "tests/test_qa.py",
+    "sha256": "5e407b923112bdba4f2c04d78b7cac4297f3dd5db8d818f3e8deb8d859dc6b78",
+    "size": 9019
+  },
+  {
+    "component": "core",
+    "path": "tests/test_qualification_error_scope.py",
+    "sha256": "89bb727f3af556c2faac3c0c5578bda517a05fded1766f64bde0d22112a61fe9",
+    "size": 2186
+  },
+  {
+    "component": "core",
+    "path": "tests/test_registry.py",
+    "sha256": "8745e6f013e3965dd0ca2939a81ee0fcde8bc95363ff26943299b6feb4e791ad",
+    "size": 7016
+  },
+  {
+    "component": "core",
+    "path": "tests/test_registry_aware_routing.py",
+    "sha256": "c8cae87d68ef3570083c6b967ae1dd9d7e53091894f39cb39a8ebbc24b7003a5",
+    "size": 12948
+  },
+  {
+    "component": "core",
+    "path": "tests/test_release.py",
+    "sha256": "4e793460cccb566227600126c7adf1eccdaede557d68bb1ff848c29723eae1aa",
+    "size": 2971
+  },
+  {
+    "component": "core",
+    "path": "tests/test_review.py",
+    "sha256": "46752abdccc43bc09eb909955ebe64dcabfc5688401415932c8eed3475000f56",
+    "size": 21708
+  },
+  {
+    "component": "core",
+    "path": "tests/test_root_runtime.py",
+    "sha256": "d239a9818231add978c1e761037ba364dc20589ccd921b4250b16400d1648bd5",
+    "size": 8993
+  },
+  {
+    "component": "core",
+    "path": "tests/test_routing_dependencies.py",
+    "sha256": "d8c58f8f629487ecea7781c3e4ad525eff4de49cd59cc029a194ee6c0404adbe",
+    "size": 9977
+  },
+  {
+    "component": "core",
+    "path": "tests/test_runtime_rate_limit_recovery.py",
+    "sha256": "4d9642d3294d061b259df63f890647634afaa4f1c1d48806a5b703edce729402",
+    "size": 11504
+  },
+  {
+    "component": "core",
+    "path": "tests/test_state_and_trace.py",
+    "sha256": "cec9bb8a1a822fb4b6c2e9aa9078930a1f18de086ab30435f0e6fdaddeb2c4ce",
+    "size": 12899
+  },
+  {
+    "component": "core",
+    "path": "tests/test_structured_decision_repair.py",
+    "sha256": "b67d65ec93f92f881a5841498d8064bd4167fa0446f1b2bc727e00d8ed7d5558",
+    "size": 9806
+  },
+  {
+    "component": "core",
+    "path": "tests/test_tool_runtime.py",
+    "sha256": "081ccc434a441ca52355792c61b06bf76a254c06d6c2cac82490749c1539c6f0",
+    "size": 23345
+  },
+  {
+    "component": "core",
+    "path": "tests/test_tools.py",
+    "sha256": "56dee05594fa097d5dafc38cdf8cba68b76ae62821cd23273ad23e12d5d1d352",
+    "size": 14550
+  },
+  {
+    "component": "core",
+    "path": "tests/test_triage.py",
+    "sha256": "e290132a519ff1d8ae6a8c78fba73b7e7b699763510cb3e4944e42b744327161",
+    "size": 6736
+  },
+  {
+    "component": "core",
+    "path": "examples/.gitkeep",
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "size": 1
+  },
+  {
+    "component": "core",
+    "path": "examples/__init__.py",
+    "sha256": "271e857d56e7e382471cfe3f27bec053139fb09611c8ca1020717dae8d1e4228",
+    "size": 46
+  },
+  {
+    "component": "core",
+    "path": "examples/basic_hierarchy.py",
+    "sha256": "01721b44be2c3d224f68b84c2ed0c748a0591f51bde525ae2ebe6037b75be84e",
+    "size": 1641
+  },
+  {
+    "component": "core",
+    "path": "examples/demo_helpers.py",
+    "sha256": "c7c8dd8b92f876b4b6f98a9ce01546c4e3dd6268a253b53a0c506f7bdb63e49c",
+    "size": 2964
+  },
+  {
+    "component": "core",
+    "path": "examples/domains/__init__.py",
+    "sha256": "bce9b44285a031be08f18033c9061873b2db0d725ef9d35ff474114072871029",
+    "size": 230
+  },
+  {
+    "component": "core",
+    "path": "examples/domains/_shared.py",
+    "sha256": "cbebc5b39c3f3c2d9397a12de60f7e2af27db3d2e89f32912d1fcab789c12587",
+    "size": 9518
+  },
+  {
+    "component": "core",
+    "path": "examples/domains/business_product.py",
+    "sha256": "815bf0761f01eded38a45633c9efd151fa30fd4dec34e68f028dbdd6f7404c90",
+    "size": 1852
+  },
+  {
+    "component": "core",
+    "path": "examples/domains/hr_document.py",
+    "sha256": "4b87512df8e8e2e287a17b634472cf32c7a5bf7ddb4b26abb1db4795680c20af",
+    "size": 1896
+  },
+  {
+    "component": "core",
+    "path": "examples/domains/it_technical.py",
+    "sha256": "e354bf22c41819e2f3f128086e0f3c4cabab0806ec780056359f78296749d179",
+    "size": 2060
+  },
+  {
+    "component": "core",
+    "path": "examples/langgraph_hierarchy.py",
+    "sha256": "e0a1807124770e2cfe310cec1e0fc9e59215760148c4d843cba2fdd90fcedd3b",
+    "size": 1651
+  },
+  {
+    "component": "core",
+    "path": "examples/mcp_local_demo.py",
+    "sha256": "c3e531826d37fca617c6be490c04271b34ad8cbd0ee5efd80b5dd7a040019491",
+    "size": 1823
+  },
+  {
+    "component": "core",
+    "path": "examples/provider_hierarchy.py",
+    "sha256": "316a72cb6767225cf0d7c34dceb779d5b00cba371db1d0af3ca7516756c35dcd",
+    "size": 1887
+  },
+  {
+    "component": "core",
+    "path": "examples/real_provider_template.py",
+    "sha256": "021c32675f1b658f7ae72f9c2061ef5a126a63463013af2a4123d18834b252a6",
+    "size": 1188
+  },
+  {
+    "component": "core",
+    "path": "examples/thesis_demo.py",
+    "sha256": "f26678b7d9648c12a5f355feeb7830a924e3a6a94904f7b2637c892912963cf3",
+    "size": 8457
+  },
+  {
+    "component": "core",
+    "path": "pyproject.toml",
+    "sha256": "a0d85914649f091066f391265ca2a16732b8ad2f2ee9895608a1681ac1114c8c",
+    "size": 1281
+  },
+  {
+    "component": "core",
+    "path": "MANIFEST.in",
+    "sha256": "01158a774482884791484a4d5870ed5824b9af28b6098f5670fdad7e8df5aa05",
+    "size": 289
+  },
+  {
+    "component": "core",
+    "path": "README.md",
+    "sha256": "c0ead3b984eb1b70c15372bffeffc9d47ee126abd8154f84453715ce4ce41982",
+    "size": 10456
+  },
+  {
+    "component": "core",
+    "path": "AGENTS.md",
+    "sha256": "85d3d14876359c6f91e3ab6a96b7362ef881f6916d23b757d8e97128af5ae625",
+    "size": 119191
+  },
+  {
+    "component": "core",
+    "path": "CHANGELOG.md",
+    "sha256": "deb7b04f9d21af98b713517df27b94f634a65bdb5f8455261702482cf31254f4",
+    "size": 2853
+  },
+  {
+    "component": "core",
+    "path": "CONTRIBUTING.md",
+    "sha256": "e4b01214a90dc040361df1d13d0d0c92dd6ca98613a0779fac2523b1d4fc5fcb",
+    "size": 1005
+  },
+  {
+    "component": "core",
+    "path": ".gitignore",
+    "sha256": "0cb61e2871b65c48deb648751e438151b7de319e3a34944f4a9dc552263261dd",
+    "size": 280
+  },
+  {
+    "component": "studio",
+    "path": "backend/Dockerfile",
+    "sha256": "5e5efd21cad846d673ba54a18810ea1e002dfa2536c7370c050e52154950d895",
+    "size": 1385
+  },
+  {
+    "component": "studio",
+    "path": "backend/Dockerfile.railway",
+    "sha256": "1e1e3cb6638999662379fb3dfc7bb09cf4e19790a9f49a75ff3e6ec861c06d54",
+    "size": 1275
+  },
+  {
+    "component": "studio",
+    "path": "backend/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/__init__.py",
+    "sha256": "13b2dd3dbeacb58729f7c0ac34a300d68901eb4b83268aca0d2bed65fd60bb9f",
+    "size": 44
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/architect.py",
+    "sha256": "a2551702a32dc81accb46d49a8ff454e552c6069253deab04e019d41527e79b2",
+    "size": 11332
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/auth.py",
+    "sha256": "180235951b8540c3db7f78fb2f2e892fd2ca029cf81f6b502bc130cdff706909",
+    "size": 9134
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/capabilities.py",
+    "sha256": "11dd981cfb110b2286890b85217e8f2d11dafa55a2bc9f33f9ae8b535fbcd62a",
+    "size": 1149
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/chats.py",
+    "sha256": "e0d2c3e1e2becd74426ce9dbc0ea303288594d14af7329466993aa246e502c69",
+    "size": 37510
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/dashboard.py",
+    "sha256": "b417929163b295cdaf2ca0e796316d03108e6e41038c37215f82cf9ce0d2329d",
+    "size": 4900
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/destinations.py",
+    "sha256": "37fb6a69b34e99d322b50c508034ff0dc77d1d21810e98824ebe4e844b6b2a90",
+    "size": 1872
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/health.py",
+    "sha256": "5abc6b1260a5b9d4b985828db2cb1b808692ec247828ca93a7a63c80ebee197d",
+    "size": 3328
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/learning.py",
+    "sha256": "3ebdfec2127ff643fd10b51cdf12074deca024469b415b7779bcccdd366e14e7",
+    "size": 19535
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/providers.py",
+    "sha256": "1c9b32dbe580d887dd98d538758d4ae8a5fe6fd2f57926e10c31dd9c61f169aa",
+    "size": 6326
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/public_v1.py",
+    "sha256": "bffc25d095428e485c78ed8e11e416714a4bf1cd039abbe2c842148e0d3f601b",
+    "size": 7535
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/public_v2.py",
+    "sha256": "fccf02f03d0896280603c432204aff1771be620412063a9ddd8bbd9e52d8a5a1",
+    "size": 21884
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/public_v3.py",
+    "sha256": "0ba9df845bb73a1f92d70ee6a42fcf45e03a71f217b9d3f7f7fb8529804151b4",
+    "size": 26159
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/runs.py",
+    "sha256": "99536fe81d4e5363a506937a41a51d60b3f7cc09d52497b2ead79995cd343d07",
+    "size": 3571
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/runtime.py",
+    "sha256": "796022baad2d2a4865ce20c2d309960e580d349f26229baa7065cdc044447ba0",
+    "size": 613
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/runtime_settings.py",
+    "sha256": "21da768340bfff4b63c832d3803247df8b3f024ae28a0d26f9570d80aed32ec8",
+    "size": 3320
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/secrets.py",
+    "sha256": "d007a93a477160d9ca85b6ab505340204935174db90d975a761608248ee47909",
+    "size": 1750
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/studio_help.py",
+    "sha256": "0940333cfcc3e84881c7ffa7cc7a5165505d35ed1c51a188aecc112bd7b060a8",
+    "size": 11214
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/studio_runs.py",
+    "sha256": "591115d3664bcc7efc5169e1d48c02c4d152b43abeffe8fc5be3d54cca5bfe84",
+    "size": 5457
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/templates.py",
+    "sha256": "d07f34b47e530e9b96d3823f75dc31125df4e976ab0dedacdcb10a39a2586565",
+    "size": 2869
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/tool_catalog.py",
+    "sha256": "428cdfb5c26bc1e96a49d44a9c0dc479fd0e3d34bd73581429abcd980f5dfb61",
+    "size": 3308
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/tools.py",
+    "sha256": "a2f2e00d49f177d701ac612d4991fe9a1ca687a967846e42593f291b870a901f",
+    "size": 3506
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/trees.py",
+    "sha256": "8254dd9693d8fb3792a8ae7137ec99e975c9295243460e89464313261a4625f7",
+    "size": 7047
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/webhooks.py",
+    "sha256": "48b804385b11b03484ef821f376dbbcc9374d70e2685064fb1effd88924703d7",
+    "size": 4675
+  },
+  {
+    "component": "studio",
+    "path": "backend/api/workspace.py",
+    "sha256": "697889f427f720e51b92353bf450a578a747844862682e04845cf8629652bdf5",
+    "size": 3261
+  },
+  {
+    "component": "studio",
+    "path": "backend/core/__init__.py",
+    "sha256": "9187ab8a2f623c99b6a4c97c973fa16672e2e978f7d41127813f92cf7efb3dce",
+    "size": 59
+  },
+  {
+    "component": "studio",
+    "path": "backend/core/authz.py",
+    "sha256": "5997123fa02345b17a5c8b65cd36237ed08347e5d764f4e52836d6537b82a6ef",
+    "size": 12324
+  },
+  {
+    "component": "studio",
+    "path": "backend/core/capabilities.py",
+    "sha256": "a32545275ca22d3a9845bae14febac34323f3c20b5e78f4eade947727a8a025b",
+    "size": 1446
+  },
+  {
+    "component": "studio",
+    "path": "backend/core/config.py",
+    "sha256": "8a4388d95a1c915c3f7672e79562f8d9cd29be8281fefb1796954c22bbb82f99",
+    "size": 2338
+  },
+  {
+    "component": "studio",
+    "path": "backend/core/local_instance.py",
+    "sha256": "4baba94cbd09395ef3648edbf63c36ab5b5ed59730109220e26bfcccbd3350ef",
+    "size": 1087
+  },
+  {
+    "component": "studio",
+    "path": "backend/core/public_api.py",
+    "sha256": "006ade6e60ca0ef0bc030d1dd29f57687ebc7c14b0101526953afac82364937e",
+    "size": 2174
+  },
+  {
+    "component": "studio",
+    "path": "backend/core/public_cors.py",
+    "sha256": "697677326381cd99dfbd59977c92645e109cde7d91ff5682ac57eec6c79e99c4",
+    "size": 2135
+  },
+  {
+    "component": "studio",
+    "path": "backend/core/sanitization.py",
+    "sha256": "b3b501532eaa2917804047349fe7c08dc3326677729c19129c6313edda7286b4",
+    "size": 1688
+  },
+  {
+    "component": "studio",
+    "path": "backend/db/__init__.py",
+    "sha256": "4e08fe5b44d3fb61e4f96fa13adb4b2d460ba5e5e28bffbfd5e37dfd37ce01dd",
+    "size": 266
+  },
+  {
+    "component": "studio",
+    "path": "backend/db/base.py",
+    "sha256": "4309d34f0b0d30d5b5b6316bf62b1a4f9fe408071b1334df74437a6f24d82426",
+    "size": 182
+  },
+  {
+    "component": "studio",
+    "path": "backend/db/migrations.py",
+    "sha256": "0e9b808d59d232e35c9a0e55200fe52cea39a64fdadd4eb2eb6a2d7bb274f5b1",
+    "size": 1238
+  },
+  {
+    "component": "studio",
+    "path": "backend/db/session.py",
+    "sha256": "133b04903aab346683f49077d31f521f7ea1e74104350a0a43f79fb3588c33cf",
+    "size": 1677
+  },
+  {
+    "component": "studio",
+    "path": "backend/db/unit_of_work.py",
+    "sha256": "dd19eb46c3ea3c4ae2dc7892ca88948cef018c6b510f6579053e19736f223dfc",
+    "size": 920
+  },
+  {
+    "component": "studio",
+    "path": "backend/docker-entrypoint.sh",
+    "sha256": "2aeef182db7f6f5ca4df0a737dc2d09a7eb3d94bd9e2cf1bdc1a80e8f021a795",
+    "size": 1969
+  },
+  {
+    "component": "studio",
+    "path": "backend/downloads/agenttree-cli-0.1.0.zip",
+    "sha256": "220d0c0b72239b58d3d2de9da3d7776bdae2923403435d73a9889d4d47b0ab25",
+    "size": 19076
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/adaptive_research.py",
+    "sha256": "3bcfff5846a7cd79fa432502c526027dde7803bcadce2fc77b8bc9836b2c5785",
+    "size": 29311
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/akaa.py",
+    "sha256": "6833c7c60eb661256655b9be3b3e4dd344145a498e29675025cfdc38158561a2",
+    "size": 131059
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/analytics.py",
+    "sha256": "959276de7362b552ad5ef011c55eb3624b2e53fd5c91bd13eeb1e204e94da172",
+    "size": 9981
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/contracts.py",
+    "sha256": "cbc5c2669200ff64f9bb085fa06b58c70484382ff05e13547695cf168df86164",
+    "size": 10012
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/embeddings.py",
+    "sha256": "7d9ac09a4c7f90ac4bd1c1672907f654ace2fa99a17b3da3abc867e6eef2c190",
+    "size": 3625
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/engine.py",
+    "sha256": "f59ae900555d1bd30a8a4b01ee248bcb5cd3b76b807840f73ac43d3ca8a21d0d",
+    "size": 17816
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/evidence_integrity.py",
+    "sha256": "76756c0d282319a13569e90657fe77a7d434126d351f354d87470631208db8f4",
+    "size": 41343
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/knowledge.py",
+    "sha256": "d599e7b7b2c9c95c3f6420de6fe896b0a23d2230f3a3c652a64ec878eab70e79",
+    "size": 19701
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/local_reranker.py",
+    "sha256": "2ea1c1e996d0068ccbc5fb546834d3550cc8fb502734e1bf223f8ff7f5ee455e",
+    "size": 2409
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/native_retrieval.py",
+    "sha256": "d66a881a5624aff8e36dcdfa77634ee83ff619f0b23a8f5d70b5de7b3c24ef68",
+    "size": 22448
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/open_domain.py",
+    "sha256": "43ddeec200f1843eeb8d5d16204b7abf16d610f70446e0273452db194f6003b2",
+    "size": 61420
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/reindex.py",
+    "sha256": "69c20554c5a205d8c1aa77f2c478fe4f0e35757c93565ebf2e52ae907a694201",
+    "size": 3185
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/requirements.py",
+    "sha256": "8899cd338fe56c8cb56267aeb5a23c222e3a79ea1ee804368aea5f33a4324236",
+    "size": 24365
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/research.py",
+    "sha256": "93b950b3a9a16cb6698042a958a67fa1c42eb3e3e99d9a6e2d42ba564d26ebad",
+    "size": 24953
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/retrieval.py",
+    "sha256": "be06b49d017faa2664045157171192a5e57b89655f9c36166f106699150879fd",
+    "size": 11025
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/retrieval_indexes.py",
+    "sha256": "c73b33e2dba0cf55bc27751ee5f9f1b3943181e0778c8c242b01f3e68a4a6f8d",
+    "size": 814
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/rksa.py",
+    "sha256": "0f7011111eb040556704042f9393ed02d088d13834c390f05486a3da5b697fa9",
+    "size": 38927
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/semantic_index.py",
+    "sha256": "e2fafddce8b17148640164f3a0b8627403a7de5c5748921e74db48635f8102e5",
+    "size": 1624
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/semantic_verification.py",
+    "sha256": "707d783acf4b3c37f7184ba382e2bc91511789125ac29280e4dfa4a7efb7f7d5",
+    "size": 10020
+  },
+  {
+    "component": "studio",
+    "path": "backend/learning/store.py",
+    "sha256": "102272cefd1564a92b3811c1f5d522da55c4cb2b5aad435f21d294ef195a7cad",
+    "size": 12173
+  },
+  {
+    "component": "studio",
+    "path": "backend/main.py",
+    "sha256": "a1a73cf0c136ba7870b906d3d244a045f00dea620ccc1b55aea27f706e343dd0",
+    "size": 11719
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/__init__.py",
+    "sha256": "f7cf009b987a9406fd9909a4f1c8307b5b747397dfba89e31b960a3264d0315a",
+    "size": 1545
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/auth.py",
+    "sha256": "6bc09bf728945593baed01b74f593b3f05ded80744c7ccc941441e96c51a62ab",
+    "size": 4392
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/chat.py",
+    "sha256": "15c456aecce3036793a1c6d5c75aa4042491c5865a31b20751fdde5c569c215a",
+    "size": 5329
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/common.py",
+    "sha256": "f641a276daa30ed2ee41e2b7051a238d40e4bfab6800b1df89a3d60794df58d2",
+    "size": 509
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/destination.py",
+    "sha256": "ea49f6a2bb9901eaa53d34589fe06c87a78763815c51b5f9ceb243945f7b43e2",
+    "size": 2617
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/experience.py",
+    "sha256": "93f81bace0bb0b33af225d1df93e39591f80caefef130b322126e2e871c781d3",
+    "size": 2221
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/knowledge.py",
+    "sha256": "e333e52b5ef2c992e7046037cecf916ca987eb13aded2ff0301892de8b196047",
+    "size": 3101
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/provider.py",
+    "sha256": "283b76f8c0a07bf34c3a3c8b50e606c0fb516d0230c2f26bee736740139e44b2",
+    "size": 2962
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/run.py",
+    "sha256": "87e4ffebf3eb8606d5404f8512d5a50fe6048094839003e15e01805e8dd6b102",
+    "size": 6972
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/runtime_policy.py",
+    "sha256": "f4d0fce188513d3edf7fd46085b89557d3e7ddedbdade4a2f2775b71f5036cf4",
+    "size": 3140
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/secret.py",
+    "sha256": "01bb3aadc44461242e563bdc5dbb068b9ceb806a116904e0754d393462bbe1dc",
+    "size": 1004
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/template.py",
+    "sha256": "8a4e488f89982f9135e07c745f048468388ddb24832a9160874f7be5972e340d",
+    "size": 1173
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/tool.py",
+    "sha256": "4d36c434f433b2229561078d71ffc6b434eb493749b7d3c2104c321b48a886b2",
+    "size": 2732
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/tree.py",
+    "sha256": "0737308dc910440c2c89e5cce646bf819a52005825eca6b6a7c95c1a215b10bb",
+    "size": 6221
+  },
+  {
+    "component": "studio",
+    "path": "backend/models/webhook.py",
+    "sha256": "2a46aba6bc86202934c1cdd08b1d84513e6309e4b99fd7268a33c28061bbf804",
+    "size": 1166
+  },
+  {
+    "component": "studio",
+    "path": "backend/providers/__init__.py",
+    "sha256": "eb73f92f15b365c7512579085c5d9bf9d7398d9bfa2d89dd8676ce223d79013f",
+    "size": 340
+  },
+  {
+    "component": "studio",
+    "path": "backend/providers/base.py",
+    "sha256": "02de3a1e1999d620e5e954140e0223d1e978f98f369be7a3eade69209d80fd97",
+    "size": 1146
+  },
+  {
+    "component": "studio",
+    "path": "backend/providers/factory.py",
+    "sha256": "ff1e2a006c4e15458107e5113106da035049d55a5cbccea9a519a99eb81a4c23",
+    "size": 1441
+  },
+  {
+    "component": "studio",
+    "path": "backend/providers/gemini.py",
+    "sha256": "a87012624e997a3d558ed273a0c7a55dcff10358cbd9247df34eb5dff547e75c",
+    "size": 3143
+  },
+  {
+    "component": "studio",
+    "path": "backend/providers/generation.py",
+    "sha256": "7a6696f2f154d72f6a2e171a90671a50ff627e7e96e5bc0ee65b534cbaac5752",
+    "size": 8439
+  },
+  {
+    "component": "studio",
+    "path": "backend/providers/http.py",
+    "sha256": "125131ef5cb686e58fd4d6254e1ea6d4819f16a78aeb27e9f0a3e591320197d6",
+    "size": 2975
+  },
+  {
+    "component": "studio",
+    "path": "backend/providers/ollama.py",
+    "sha256": "4f2cc77538f79852a703abecc51516bc1dd648069b5e0a54ad409726008b0aca",
+    "size": 3631
+  },
+  {
+    "component": "studio",
+    "path": "backend/providers/openai.py",
+    "sha256": "6cc7eb624a31089ab582d465d3212f5cab55b40895b468b5b943063cbb7de595",
+    "size": 2835
+  },
+  {
+    "component": "studio",
+    "path": "backend/repositories/__init__.py",
+    "sha256": "0d7179d054c4e69537d1c560672be19638b98268f5396adc04a7c62111e0ac1f",
+    "size": 474
+  },
+  {
+    "component": "studio",
+    "path": "backend/repositories/protocols.py",
+    "sha256": "7e3cdb564e8e41d0e3f6c1c8a7f935c27b8969e93fc392efac88e61ee06750e6",
+    "size": 1322
+  },
+  {
+    "component": "studio",
+    "path": "backend/repositories/sqlalchemy.py",
+    "sha256": "7daae329dd715b00e67b76baec3f09472b4399ee952d955fae3b2a9d87a5b429",
+    "size": 4101
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/__init__.py",
+    "sha256": "474f6ec3e86e0d114e362ae2c22869896b3e45eafbd44bd8c9061660dc08363c",
+    "size": 1532
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/architect.py",
+    "sha256": "89f32c21f8884bd3da8d98c0c32ce5ec623e0921828e6358ec9a7518e061db7b",
+    "size": 12010
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/auth.py",
+    "sha256": "4b88b9055fcefd228bc1153c683818d9a1cf1b167fd1dfc1613c0aa89e42f844",
+    "size": 3965
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/capability.py",
+    "sha256": "2d9270f4fd6ac44afe006d208fcbcecc3569b2d6ac43877cb109baa4fa904372",
+    "size": 2069
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/conversation.py",
+    "sha256": "70e6e72d37f4b6303b9c85a411160d06e94504bb0a13db686628dd6a6ddf6052",
+    "size": 6097
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/dashboard.py",
+    "sha256": "2cb6608032461892ad227ab81275f52c0bbcb0a808d624528198f751b1408764",
+    "size": 2601
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/dependency.py",
+    "sha256": "df3b6cd57f4a17300f652d437d50d8af9743919c37b34fde9b700241a113314e",
+    "size": 814
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/destination.py",
+    "sha256": "d5752860436555392fb5d4c143f063fffbc4bb6ad594d8057e42303d7be1e73f",
+    "size": 2997
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/health.py",
+    "sha256": "d480ecffea888aee147bb8e29f84eb920102cb44975f1636950c43f3018fda2a",
+    "size": 954
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/provider.py",
+    "sha256": "038b8f1f8b1afcc0967baea96ad1e897ed3390a98bf271bed8ac3dcfa84a9f9a",
+    "size": 3417
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/public_api.py",
+    "sha256": "a0c57038b1087af96122b28f7b676376e7a258faeaae6549a212a9d0e21bb4ca",
+    "size": 2232
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/public_api_v2.py",
+    "sha256": "e521fa9739ad4bf9bebb4cb762a8797d7abc183dfe2750503299a3538c1ddc05",
+    "size": 4115
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/run.py",
+    "sha256": "c4cb02ddf431c2d464e03e515060a9df569fad9a4c48aa3bc3a9579dd5057ce0",
+    "size": 4567
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/secret.py",
+    "sha256": "47975c1b5e64440a0a1f58341a3612e39ee7d5584b72eb2249f7a75907c62208",
+    "size": 1337
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/template.py",
+    "sha256": "2ae8dd9344ebbc6a09986894f118c38cfe0ec42ffe690ce1fcbbbfc5b5b313ed",
+    "size": 15085
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/tool.py",
+    "sha256": "8106f3042f7e7c8e1c95936f2c4239d077f30bf1553fd32aac6caac32bcb5aad",
+    "size": 3273
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/tool_loop.py",
+    "sha256": "32122cb9a6c918b88a8fb7ec46de51c58639598ae44241fd4e93f3b6dc7cf9bf",
+    "size": 3369
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/tree.py",
+    "sha256": "844d5a2b71c6eafd6f2b3247517a31a302922e260f510c53d95cebe72bd2c8f9",
+    "size": 5520
+  },
+  {
+    "component": "studio",
+    "path": "backend/schemas/webhook.py",
+    "sha256": "5977939d00573aff8fe1f6ae0f9ea2bd12be265421627372937a86fd015d584f",
+    "size": 1153
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/__init__.py",
+    "sha256": "f4cd208553e5b09fddfb767fe099fe78cd98d6c5554118e04305014f474ecd62",
+    "size": 51
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/agenttree_service.py",
+    "sha256": "f7348a3239d9fa360f6fbfad392b0a71e5124913b850d6c012240e5d597f94b3",
+    "size": 937
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/architect_catalog.py",
+    "sha256": "5dd94c4213db9456628ec48cff3d1429bb25cd4ed2a2a9614621a3c413eb29c5",
+    "size": 11103
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/architect_configuration.py",
+    "sha256": "bd9acc035c9dd95e4b666ca029dbe9b2563d32773334bcf7d47da8b9149608e0",
+    "size": 6826
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/architect_jobs.py",
+    "sha256": "355e89bfa2f7a1464e3bfd1d0ba7e26b70991117b1aa9d63d04bac19cfd256a8",
+    "size": 56842
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/architect_multistage.py",
+    "sha256": "011b8447a579bf862f3b9ce09460480c7fe8269772e80712538dcb2583c5337d",
+    "size": 55298
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/architect_multistage_runner.py",
+    "sha256": "70bafd44c41792507f83357463a73e7267bae7ed60e68139ce2edf5217c845f2",
+    "size": 121580
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/async_runs.py",
+    "sha256": "1f2a9ec59d3671f9c985c879c0d03733b184edc0947e920f7f3ccea037d1c2b6",
+    "size": 7067
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/auth_service.py",
+    "sha256": "dd651ba47e047551f09400e7a20403c82b2a2ade17202d36c23a39a5a005eb68",
+    "size": 18190
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/capability_service.py",
+    "sha256": "b2a8bbac9914eb547d5afe42f34a9ccbac2c9eedeac8d674bfa1c0ce56515b6f",
+    "size": 7163
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/chat_extract.py",
+    "sha256": "b6ba43507f7a1d7ab16fcf4cdef645c00da8b64e8d140c6bdaf22d4a35bc1e18",
+    "size": 1920
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/chat_uploads.py",
+    "sha256": "8fe032e0aa1a940f0049e4691348602fc9734de1ed28af2c3f3f7d6497df676e",
+    "size": 3725
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/conversation_access.py",
+    "sha256": "98336cdc279e3c8e06b68edb6890de10862b0e59f1eae45b7bdec1b11a07fdc4",
+    "size": 2635
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/conversation_context.py",
+    "sha256": "0322c7778203d0d4b018f3942510e955679793b89bae85c66ec822a6b7f14201",
+    "size": 5716
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/conversation_events.py",
+    "sha256": "c7ca518bf6c7731c0cd25d45be0bea3010a62ec136509e6fc3ee95ade5052da8",
+    "size": 9044
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/conversations.py",
+    "sha256": "8c99a047433f4fb93ba39679853d673b65541d5ec44e121ecb36c03c1bf549b4",
+    "size": 26179
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/core_runtime.py",
+    "sha256": "764ed94cb9958f6eba5a3b29d316a1134e524046ce62a0f713cd25c710792d2a",
+    "size": 5626
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/dashboard_service.py",
+    "sha256": "d9db0595b12d268f351b1e43d9193c77306f10241da63392ea971511bb3650bb",
+    "size": 8611
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/dependency_service.py",
+    "sha256": "f4b5ffa76098f27697d4d1db9a1011a8c60ac541fdb3c1553fc5e7b373062ee2",
+    "size": 5408
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/destination_service.py",
+    "sha256": "7e390eeccd727b95cd3b871c3d0e6fe6d1ee961121c4ecb598c2be8058750ba0",
+    "size": 10270
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/errors.py",
+    "sha256": "cf248fa593ebbb073189f7fdafc360e1ae8deb26f5fb8c7755c2e73658b81d86",
+    "size": 828
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/execution_backend.py",
+    "sha256": "504dc96d6461addc709eb5ae16214705654fbf0753a6c002137382e7b32ce49b",
+    "size": 539
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/model_capabilities.py",
+    "sha256": "a3e4fefdac3fd47827f9b12123266f7869fdb376e4a8351b51b51e326a60aa0b",
+    "size": 1935
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/model_discovery_service.py",
+    "sha256": "879816ccbb9bf3f0f3e76286bce051dd4e03bf190c6ef3bf4794ee654f3a8259",
+    "size": 35785
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/model_presets.py",
+    "sha256": "d29006fba042ecc820d8a9440734bb707d2535e2c6a23233b4b9e904672a9787",
+    "size": 8539
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/model_qualification.py",
+    "sha256": "072c5902f212a58e46763eac2c7b28f34b60d6ba5cce4932501aee0c8a393790",
+    "size": 11373
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/operational_metrics.py",
+    "sha256": "eac66ba8c637d86e4acd0500df84bf0fb1b31e77ed9440efa5d956ebb0ffc605",
+    "size": 2094
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/primary_assistant.py",
+    "sha256": "e1d04ab430d2e2d9d6f5fbec08d836115aa7eae95af7f5bf0e3a724a3ed241d0",
+    "size": 24603
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/provider_service.py",
+    "sha256": "422704f220b4241914b225bc7e30e25b3b118ec9666a414d5df81c55fd394cf7",
+    "size": 13507
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/qualification_control.py",
+    "sha256": "9b11ede812f3683007266f95e620ce04c3783f4b76e8a89337968de7ea3a4dd7",
+    "size": 1860
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/qualification_jobs.py",
+    "sha256": "c59c14062b8a78b8fa19a1819deb72f922cd9d26d142f39e9697905f146761f0",
+    "size": 18408
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/resource_identity.py",
+    "sha256": "cb47e9d1b975b16ccf6711045382782e0c4861223ec96094b646060d32f4b5b6",
+    "size": 1212
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/run_service.py",
+    "sha256": "76f28a09c61c80bd427ccb879a3e3373083319b87d9dc7a4571982f8aa6052ee",
+    "size": 47487
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/runtime_builder.py",
+    "sha256": "75a96ac7c5f083d58c63d70308312e3c4228ec9232469be5f62b90002acdc100",
+    "size": 28060
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/runtime_policy.py",
+    "sha256": "81be7dd8c271389dfae2ca375ed30fb9ee8d2ddba9e3ff1d596b5834e23ac494",
+    "size": 45597
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/secret_service.py",
+    "sha256": "f17cb758d3d4e93113ea5a97fc1f402a399da3dd2b781f58fff5891c88db99af",
+    "size": 5445
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/skills.py",
+    "sha256": "97db43cc20de4944788bc8664237888d701fc1e093f6fd0eec5ec82d1547efa1",
+    "size": 4591
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/system_monitor.py",
+    "sha256": "b9b0d766cb22c49ac0599de560255d21693c73e8359c574df9a5679638d60bc5",
+    "size": 19815
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/team_architect.py",
+    "sha256": "bae6f4bf743eb23aaceb8ddb5031a67f703baf6af2f2e1a13782e44ce962225e",
+    "size": 72984
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/team_context.py",
+    "sha256": "ed10e0501ce9844b04872bb14a4c944d2c30830a9b1f80e66db929bac34a9b17",
+    "size": 1972
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/team_lifecycle.py",
+    "sha256": "417904f4de964e23b23846489e3d1a522afbf0bea675b8bcdc1096f6548f6b3d",
+    "size": 41580
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/team_pipeline.py",
+    "sha256": "984751570d170ea717019d70cf8efc0c69a0e5963e248c5b75fb247d1d99d12b",
+    "size": 31023
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/template_requirements.py",
+    "sha256": "6e5fed8f908bc412434cdc82e328ad5e34044abfa90108e0b865d79384487a19",
+    "size": 5174
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/template_service.py",
+    "sha256": "f34d8008ed0ebd3f5c9848387875c1a050c1ff631aba675967e114538b0321e3",
+    "size": 17612
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/template_setup_service.py",
+    "sha256": "5baf8bda0b71ced41f39b9e5f68a40f1e720b1f0a57fd6006df5dcc1172eda7f",
+    "size": 24103
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/tool_aware_specialist_executor.py",
+    "sha256": "c0a551e68488dfd11369bdcf920ab2b2f0e4a82faba7d37a448bfdd73b6d30ac",
+    "size": 18434
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/tool_catalog_service.py",
+    "sha256": "2dc5c1fc7cb93bda576088e093a4916e2a8cb05cb962f0962d9625471839b6fa",
+    "size": 11918
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/tool_service.py",
+    "sha256": "3cdc5435a5240b7135d0a2cf2c61d95e27bf9a3347899a98fd622b0f799495a6",
+    "size": 20617
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/tree_contracts.py",
+    "sha256": "0c5cf7f874ebb3b856e056a227b34e04f8656ebde49e6c15644d11c33fd6633f",
+    "size": 964
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/tree_service.py",
+    "sha256": "35777a4de30f95ef76ad7c010f3295f0ff47d9f2d3dc47281268ed63ce774bbb",
+    "size": 45119
+  },
+  {
+    "component": "studio",
+    "path": "backend/services/webhook_service.py",
+    "sha256": "9675cf53498ed05a42a251f31bdbef882618c80aeb028fd5e726d93f07d6b96e",
+    "size": 5357
+  },
+  {
+    "component": "studio",
+    "path": "backend/templates/__init__.py",
+    "sha256": "1f5efe68d627649973fa7a0b1f31ce9ea432a51e450bd4e552d057619226b561",
+    "size": 60
+  },
+  {
+    "component": "studio",
+    "path": "backend/templates/builtin.py",
+    "sha256": "12d49e721f88a54e54c54961de4b704c5bdc64c918a86165d6320ada49b83ea8",
+    "size": 20935
+  },
+  {
+    "component": "studio",
+    "path": "backend/tools/__init__.py",
+    "sha256": "40f10cbbd6b4492dab8e9f357d695bd050c1d82cb572641ccb6e8cb72bd9bc49",
+    "size": 148
+  },
+  {
+    "component": "studio",
+    "path": "backend/tools/builtin.py",
+    "sha256": "ed2e34cc9ce50cd5a6f5257e96ed1ef451b0a45bb41b00edb6efa958e12b9ccd",
+    "size": 10141
+  },
+  {
+    "component": "studio",
+    "path": "backend/tools/catalog.py",
+    "sha256": "2034581164f95e1baf230cefe221bd90fb328ddc34c5d1f385d870f065f877ba",
+    "size": 9344
+  },
+  {
+    "component": "studio",
+    "path": "backend/tools/factory.py",
+    "sha256": "56e9e180600462f2714255a9ee3e4c8992ce08e52dafeb53cee276f8b24b93b2",
+    "size": 5206
+  },
+  {
+    "component": "studio",
+    "path": "backend/tools/http_api.py",
+    "sha256": "f3a983ba3ce6f75f18f53e0bea59d833b6c67321b9268d671a6e843289a36558",
+    "size": 7979
+  },
+  {
+    "component": "studio",
+    "path": "backend/tools/managed_packages.py",
+    "sha256": "5be6ff062817337a8c82dea5d57607c517a4a8f9dcd73d1b83077b26e15453fa",
+    "size": 2525
+  },
+  {
+    "component": "studio",
+    "path": "alembic/env.py",
+    "sha256": "6a4c37a68ec4131ed10d790b315782bb6cbf68c28cdabfdd993caac391a313f0",
+    "size": 2025
+  },
+  {
+    "component": "studio",
+    "path": "alembic/script.py.mako",
+    "sha256": "99d6c0cee242a74e624ed32f4c6fe0090370d935c52ab2f56a77c8da428b9116",
+    "size": 499
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0001_current_schema_baseline.py",
+    "sha256": "5a4ffa2ee0ee967be8a30fbec1ff8035c0fc4bf5d3e95541353d772fd78bc9f7",
+    "size": 1997
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0002_destinations_and_invocation.py",
+    "sha256": "9a9e61e29f018a888b1ac1832cb2effb5ee06648a085233433e8a0108eaea63e",
+    "size": 3699
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0003_model_qualification.py",
+    "sha256": "54ee14ee5ecfa497a5f380e7a677a7b563e3527fd60ced5ed5c599a1a6551d41",
+    "size": 2012
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0004_authentication.py",
+    "sha256": "d33b34419eb522c2acc11b96655e2218c0c68cb81974e786bd30bd1c2ba3d0fe",
+    "size": 3799
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0005_primary_admin.py",
+    "sha256": "9f972fd63ce3421d04bc2e7f6a8001535d498896bff4eaa6aa683f6adda301eb",
+    "size": 1646
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0006_tree_access_mode.py",
+    "sha256": "5346d8ab1d96db5dcc71f61ce6a314d5df11900ce8dfd039969a377ed62d5f9f",
+    "size": 562
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0007_api_token_last_used.py",
+    "sha256": "27f80161ca8aecac0f44ab399a8338f2f8289efec2ef6c3b4908e4aace12d654",
+    "size": 542
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0008_core_runtime_integration.py",
+    "sha256": "165e76f2507d5e802490f8c460790f2183934565ace7f310089be3da89352c0b",
+    "size": 3852
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0009_public_api_v2.py",
+    "sha256": "e122b2076031b2be29694ef001b76437cf9f2d886f39f0e3b6126ce78d32fc5b",
+    "size": 4929
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0010_tree_templates.py",
+    "sha256": "5db8e57060bb6e229b3294f02666b3971db04a8b1eba60a54370035bb0fd2844",
+    "size": 1391
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0011_template_instances.py",
+    "sha256": "63a83871d76bf0f5638d9d617574a3979b362c4139fa864d9f6e0ebc4802d93a",
+    "size": 808
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0012_webhook_integrations.py",
+    "sha256": "0264a764bf847e33559115f1c462b5b00b52870323483595ad728e955e7bb3ee",
+    "size": 1358
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0013_run_cancellation_status.py",
+    "sha256": "4b18a03959daedd0df26aa51af2057a12183705e8adb06e09ce73f0568b996f6",
+    "size": 1336
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0014_historical_resource_identity.py",
+    "sha256": "4999cb30af802eb2ef88888c6acfc325534464d90be1a65f2de48f7409bf09a4",
+    "size": 3122
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0015_chat_sessions.py",
+    "sha256": "9476104c8f976dc6363b2fc671c3b18ba0fe59391c6e22f17a2e45473bfb75e7",
+    "size": 1342
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0016_chat_uploads.py",
+    "sha256": "2a0a3095534f0955348db96a223f93b722826b92f1e67da26ed2f6ea25b2f896",
+    "size": 1228
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0017_dependency_event_cursors.py",
+    "sha256": "436372a743d780177765590cd0f81e898b6abeedb7af61557d95a306586e8ba9",
+    "size": 1605
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0018_architect_provenance.py",
+    "sha256": "f79f64265f40cac68f0f01c89e1d32e3ae6da2d0792f1ef13b818490832c20a9",
+    "size": 2266
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0019_runtime_policy_jobs.py",
+    "sha256": "0d82aec04e6381cde7ba8c9ca2baffffc1e7c44fe2b1f15fc415ff99b1bb0057",
+    "size": 833
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0020_qualification_checkpoint.py",
+    "sha256": "abe901c84c925054ecbd4de8c373075011d8fa2582e3c7d06f80f379efbb29ce",
+    "size": 882
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0021_experience_memory.py",
+    "sha256": "0b8278bbcf4d31b15ebc812d7ee300ed0263a416a318860d0271da364a4cf86a",
+    "size": 3306
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0022_quarantine_qa_model.py",
+    "sha256": "87fb50110f9a78d98868aa12a0d0668123e0ae98b81412e3dbdd6f6befdfc36b",
+    "size": 2469
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0023_akaa_knowledge.py",
+    "sha256": "532f5f1782081f120ddc371a2319730554f9942d149d95055edd41d08a464d5c",
+    "size": 3071
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0024_account_display_name.py",
+    "sha256": "6762ca41e4f530e48f82c7e514d6a108b5c4e174c0b963bfd53c3e491c1ef3e2",
+    "size": 769
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0025_native_retrieval.py",
+    "sha256": "2bfceefb67ca9b1b7e993cf4203cfeca11b5cddde64b8f3d89eedf94c70c1d87",
+    "size": 5710
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0026_retrieval_generations.py",
+    "sha256": "f6736f34919f028bcb38d4a52d88826026d1e5f8e62b015800019285f8c2cd4d",
+    "size": 2140
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0027_knowledge_history.py",
+    "sha256": "5cf49443d235b26dd4cf8784e7d8f6ef97287be2af74e99b8aef4b08d192c160",
+    "size": 2074
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0028_primary_assistant.py",
+    "sha256": "993939f406eb2385904db816809b3b81760442b6a371cc1efbb4e6b81769e568",
+    "size": 1317
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0029_conversation_lifecycle.py",
+    "sha256": "ce62d726b6c224bb87d59d5a61bcdb464f2ad2f8d6786f097103ed3ea327f223",
+    "size": 2929
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0030_chat_archive.py",
+    "sha256": "1c8272ccbd77c713cceaa719970554b6b892bff03e37fcda01639ee6effbc6ec",
+    "size": 535
+  },
+  {
+    "component": "studio",
+    "path": "alembic/versions/0031_conversation_api.py",
+    "sha256": "4495a2e45ad7bdcc7df5e033a09ed7c256523ff5db705eba80c0b3b005fa3764",
+    "size": 3077
+  },
+  {
+    "component": "studio",
+    "path": "tests/conftest.py",
+    "sha256": "ebd85822ccb7c59ea167d66ec42a73ff9925ed8bd1afd531b0cd13ec33526e4d",
+    "size": 1965
+  },
+  {
+    "component": "studio",
+    "path": "tests/fixtures/model-response-shapes.json",
+    "sha256": "4e2cf3d5dbf11682bf3288ac19947c613668ed5ce54448e23faf6944d6fc5505",
+    "size": 32774
+  },
+  {
+    "component": "studio",
+    "path": "tests/qualification_fixture.py",
+    "sha256": "a3213cc9e5c84e83fb408bde793acca5565416ccb465dad89c4b82850963c104",
+    "size": 476
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_access_profiles.py",
+    "sha256": "9d6d362eb0d238980e3bbe5f7412a7897bde5726898e466da7e0cd63673bbcc0",
+    "size": 5324
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_agenttree_service.py",
+    "sha256": "b34086faaf7646a6fa276505d135f9151b7daee7445d814e9c3f44553576e67f",
+    "size": 846
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_akaa_growth.py",
+    "sha256": "cece945b958a91a76b70ba9d815e49d42ca2869c8e363b983c6962961add89f0",
+    "size": 6360
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_akaa_rksa.py",
+    "sha256": "e2e50b1f590f6ab50ba0b375960be5e26e2f7f5558a6ead7537560eb0434bcc5",
+    "size": 35035
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_akaa_stabilization.py",
+    "sha256": "eb6ab66e45819f49a1273e10cacc31d320c80fc92135ab5b5b92cf6c2fc57bcd",
+    "size": 7570
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_architect_configuration.py",
+    "sha256": "59b3dfea9d42b273d3061b1aa02e7faa0a180409a1318f4536e5bb7a24eb5ce1",
+    "size": 7482
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_auth.py",
+    "sha256": "c0e8afa3e54fc671af569b138c8b83b78212a60d4cd9ec2fd98a75e5bc15c197",
+    "size": 43793
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_capabilities.py",
+    "sha256": "565c021565e0c1da0264018f5527b15a2f1d239144d87cc15c09d2a150e32d29",
+    "size": 8067
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_certification_regressions.py",
+    "sha256": "6843f27d0d3302aa4bf92b8d67264ab2992b2225e65deace80df662451dd8d51",
+    "size": 2093
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_chat_sessions.py",
+    "sha256": "dfddf8f1c5d6a269cd0ac754a7edafc34cd664437d9a2d99de9599f3c1837dac",
+    "size": 16360
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_chat_uploads.py",
+    "sha256": "9a2cb7c1b1c9acc5ddd97b5556cb1a6ff643ddc3874fbc208da92c010576a216",
+    "size": 9655
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_collaborative_delivery.py",
+    "sha256": "e074abc790de0d1de535beddaed4acd9b3286e648f405ff2633f61ed4f8bb71b",
+    "size": 5519
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_dashboard.py",
+    "sha256": "7cbaefb5c7467e175dab22205160a6562c6c59c36c2147a7e0dfc1265f42cd1e",
+    "size": 3083
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_destinations.py",
+    "sha256": "c8f4265d9baa353db3075db6f3c2c917e52e59c0ab993b8301b29d1a2bb6c4da",
+    "size": 6787
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_execution_modes.py",
+    "sha256": "2cf8e65424cfc9aae437869f01078bd8807c7510a57670fbef504b9fdd93a8aa",
+    "size": 3187
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_experience_learning.py",
+    "sha256": "d93265680f027bc5708989b776d6d06a1bb1a4faae8eef178df441367e4ec55e",
+    "size": 33742
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_health.py",
+    "sha256": "c2123b98cb41b57768eed3bce36d8aafca504ec7d3cde50a0d374629fc7b6861",
+    "size": 3938
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_historical_resource_lifecycle.py",
+    "sha256": "c93528fc41d6c42c45f6858bc86671d824c3100c0545d36d7eebf6d707b9a176",
+    "size": 10911
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_local_reranker.py",
+    "sha256": "a77bcfb9c38f89a81a1906746c8e469b434c4e5392268d92fd928b98498972c6",
+    "size": 733
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_local_stabilization.py",
+    "sha256": "ac6bb2ea18cf5d0698735a57309a64ab74df76148d7ba5c3c87c0df347dd65f7",
+    "size": 10311
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_localization.py",
+    "sha256": "e43e18f9bac7f4b1e67303e6a9e598c8afb65f10785ccc56a71eb24659a8d37a",
+    "size": 1265
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_managed_tool_packages.py",
+    "sha256": "e42117992bf2aeb57adb8e0d95757f0cf7fc536ec0b6859945980f63d3809485",
+    "size": 4981
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_model_capability_gating.py",
+    "sha256": "3536f17297983190e21b71f70e349e1ef6d77b2765b51c73645e50a1e598a9f2",
+    "size": 5693
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_model_qualification_failures.py",
+    "sha256": "44351b86e05b9c542f4b191b1277d86d9cb16a8dc57d3dc7db0c3cb8a1d24293",
+    "size": 5439
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_model_response_corpus.py",
+    "sha256": "47e6f48dacaf5222438d1ce33ffa68b15d6ed32bbbb5559252bf4f5b5d8eb8fc",
+    "size": 858
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_native_retention_policy.py",
+    "sha256": "c652f3535681babc1190ddc9be2aec0b403923824b8baef4aa4c82690a1eefdf",
+    "size": 1021
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_native_retrieval.py",
+    "sha256": "43d561912fc7459188d05ce3e252b32d412a9ac71971f7592374a343ec8acdbc",
+    "size": 2877
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_onboarding.py",
+    "sha256": "7b40c2c88cbcfcf6ca7ed113793d846ba5d8890676f4d62c506fb54ef50fc957",
+    "size": 5279
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase1_stabilization.py",
+    "sha256": "c3dfcb78226fe4dc1f86b86dd6e2aeeef6c3e467fed5bf13067da5dd40fa116f",
+    "size": 13718
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase33_presets.py",
+    "sha256": "57e7fc5ca6fcc772ab5dae81923e4cc946693f4f04f43332f38ddb689a2f6f20",
+    "size": 4846
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase34_context_policy.py",
+    "sha256": "cd3ea26376e4e72cccea3d437f6aa1e042522ab6bbfbf0eeede74fcd14692b9a",
+    "size": 7236
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase34_scheduler.py",
+    "sha256": "1f9f44cd87dc0737c38a94503b6e84634f78f360f33dbdf06cb29aa3b9fbb4f6",
+    "size": 5821
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase631_adaptive_learning.py",
+    "sha256": "988073ff1ac9c5d8b638e3f694ab2bd71fb2a0a445e1994d866be288455e3695",
+    "size": 46612
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase631_final_stabilization.py",
+    "sha256": "6b2c8dbcdd6c9874828ef4b764c10d9fd1ba522a4ec92799c432c4a78e865a57",
+    "size": 27068
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase631_independent_audit.py",
+    "sha256": "2feedee9a7a76eefecb11a44a15bd552ddbf936d11979151ae510860afff59ae",
+    "size": 38633
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase631_learning_gate_correction.py",
+    "sha256": "75e40b311ca3eabc65ae86d319f90bb1a9b0fa8d972039ac48e4de8c51a973df",
+    "size": 32363
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase631_master_bugfix.py",
+    "sha256": "17832d2479d671c136a0f534a7887013677ae02843d5ef2ecb8f984a7f5b91b0",
+    "size": 42505
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase631_multistage.py",
+    "sha256": "4ef6605610dcc847a5ec6ca027dfcf6ecc784177235b9d6b1b26a11fe5a94510",
+    "size": 33877
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase63_acceptance.py",
+    "sha256": "0fa47391abd4752ecb506acda3c81ffa78d991464c1845bc39ea0886ecb8625d",
+    "size": 24448
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase63_context_manager.py",
+    "sha256": "e0bcd55fc4d5b2b3916d986b2ae08bfa801d29af9efb30c9fde47791434d4d5d",
+    "size": 12010
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_phase8a_core_runtime.py",
+    "sha256": "8e593399e569c2d7feb0ac9556d47ad84aa5e65f84b5065ab5a2456853eab8fb",
+    "size": 12150
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_pre_phase631_pipeline.py",
+    "sha256": "61999fb374eb68767ec40a59e8850751f2da2a6619d9299ea1453e55cf6cafca",
+    "size": 22483
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_primary_assistant.py",
+    "sha256": "fd3d77a8879da125c8a156df8babaeef564fd1de582776699b65bc15006e93f2",
+    "size": 26792
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_provider_adapters.py",
+    "sha256": "c12b857916897bb7ff98946b3e22d5c5497dd7fa78bc43fcf73185f60fcb126d",
+    "size": 5995
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_provider_management.py",
+    "sha256": "596d59c077ea14153e5456a6a2bee30e9c47b13e9bc249d642aa2036a8cb9073",
+    "size": 25614
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_provider_traffic_integration.py",
+    "sha256": "32774fc6c446e1fcac6a9081ec3b95073d49698bce6d1bc41e6eded5ee6de13d",
+    "size": 3339
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_public_api.py",
+    "sha256": "f200a49ae0ad88167ebbb95cb6ba3966733b4f72db178a7844e84c4f94927fb5",
+    "size": 16009
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_public_api_v2.py",
+    "sha256": "82be4b138e5dc16fb62fa70e9b296f7355575a8dc693f742c854deb40af33770",
+    "size": 13611
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_public_api_v3.py",
+    "sha256": "69e4d9d1a2faa01f5a7ab594143f0075758d1d42611d835b2519154eb245b52d",
+    "size": 19769
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_qualification_continuation.py",
+    "sha256": "ce5b8b8053117470516adcd27ce135797e238b1e4d4a909474888b54db9c6498",
+    "size": 10036
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_railway_config.py",
+    "sha256": "30cd601e136e9f4c7507f2e4fc17f4a951a1df59c957b119c4fb49487fd95321",
+    "size": 1287
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_release_packaging.py",
+    "sha256": "198c25b0bb4b43032424ff77ef77d6fafda60343ca0ce1b7d38ba70d2a50f050",
+    "size": 3071
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_resource_dependencies.py",
+    "sha256": "c3f017277bcce6ecef6f3c1ba0c02254c2d713c365fca3a0e51ab6b1a2c434c5",
+    "size": 8524
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_resource_history_migration.py",
+    "sha256": "1fda64db666cd5e21b502d003b637bbf032dba43ecf49bac04772989f99685fa",
+    "size": 3310
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_resource_persistence.py",
+    "sha256": "6d6e9aad1154644b96a8c65ab1c79a4eae8209f54104509bb2bddd02346f0380",
+    "size": 5718
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_runs.py",
+    "sha256": "ce94c2c2986d08ac86f0f94a7491cdf77919e37c1402345d6284808d3251fb7b",
+    "size": 24632
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_runtime_certification.py",
+    "sha256": "0b84c65003c78a368e2876283aed0bafd46db2f80cd47aeb697bd76870e97520",
+    "size": 7449
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_runtime_policy_jobs.py",
+    "sha256": "e70a73ad81a12d54e9d4af2c1f4d4366274ec4609a9cec3d716ad38a7c4f065a",
+    "size": 12663
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_startup_lifespan.py",
+    "sha256": "67997779597425ccba5477b44b26aa2773e2baac2fa3786a9987b80b35e9145e",
+    "size": 4553
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_structured_model_qualification.py",
+    "sha256": "0e3be9136529ff8c24139b43aaff474ba76fb3ddcc370fed3f9423b007b3fa2a",
+    "size": 8429
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_studio_live_runs.py",
+    "sha256": "cc9579f205c191535346983b5d7e91d3fa1cc58ea3f5cf4cc1028b63fd985c68",
+    "size": 4231
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_team_architect.py",
+    "sha256": "94c09873068ea196d92ef05a2ed2d84afa2704b95569d905448b01f9a5dcafda",
+    "size": 51079
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_team_lifecycle.py",
+    "sha256": "2bc53d94d87afb3fbf9e435490c3317f81f78fc38cccdfd810fae7f219ab346f",
+    "size": 24872
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_template_setup.py",
+    "sha256": "ec83595c619afe32fb99c5617dcd8ea570b9a56e3c165a9a1d9bf7cebd7aa2e0",
+    "size": 25056
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_templates.py",
+    "sha256": "a3876a6449f5d108c156fae238efafa0cb383179a2cab1993f654d3cba53568a",
+    "size": 11904
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_tool_aware_specialist.py",
+    "sha256": "902137a81c6a2171253b48b389660df05fa31af2dc3632d4ad7aeb8e52ff177b",
+    "size": 15385
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_tool_catalog.py",
+    "sha256": "95e5e32c05db4da574dd5c5d39d5aaa8f6ef6adc4990b4de75df1c477d41b074",
+    "size": 8516
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_tools_runtime.py",
+    "sha256": "180a59b76e006f155bf408f12134721901f6ac05fdaaa537cd5d08d15e9491ea",
+    "size": 15304
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_trees.py",
+    "sha256": "64aff78b9bd36a2e2d938b60f58f69eb70fd3b47b1c22c49972fc88277ef1d29",
+    "size": 23430
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_user_workspace.py",
+    "sha256": "bc99667f8c95e7cd4e59449e7917128072167458d552d9d4d77f553a5274afc3",
+    "size": 5110
+  },
+  {
+    "component": "studio",
+    "path": "tests/test_webhooks.py",
+    "sha256": "2a311f37df6beb14c34b4c14f4285000b0abeddc045f09e68624d6dbab1fb6be",
+    "size": 10227
+  },
+  {
+    "component": "studio",
+    "path": "scripts/benchmark_foundation_pilot.py",
+    "sha256": "4d6f9b97e0370f6283ecf691f270fd6aa640d5ec0110dd2faf5f00d4560e80d1",
+    "size": 7467
+  },
+  {
+    "component": "studio",
+    "path": "scripts/benchmark_hybrid_stage.py",
+    "sha256": "7b1b1ae77d40717e9f4c2b1f944710ff49e950b818139db221e89ecac8757f06",
+    "size": 5053
+  },
+  {
+    "component": "studio",
+    "path": "scripts/benchmark_native_retrieval.py",
+    "sha256": "5dfd99f3783a1075c5dcc9c5816559e9a5c89f64f0e5e5dfc794a039385327ff",
+    "size": 5425
+  },
+  {
+    "component": "studio",
+    "path": "scripts/benchmark_partitioned_retrieval.py",
+    "sha256": "ef8069196ed267a50da006be01132de10c5e669434a42d6a33141fc28e35316a",
+    "size": 4930
+  },
+  {
+    "component": "studio",
+    "path": "scripts/benchmark_retrieval_optimization.py",
+    "sha256": "a3be3e0e26093f862072024d67974a7e5e3e4439a2babf66f3824d9aada90746",
+    "size": 12413
+  },
+  {
+    "component": "studio",
+    "path": "scripts/benchmark_retrieval_optimization_quality.py",
+    "sha256": "32768f64b8fad752489ff04a16ddaeb7cf402ba65bccf5539131297255cc7710",
+    "size": 14975
+  },
+  {
+    "component": "studio",
+    "path": "scripts/benchmark_retrieval_quality.py",
+    "sha256": "8997d8091880274edea25db2a30a118698e735fd700adeff03a6b5671809c45a",
+    "size": 8853
+  },
+  {
+    "component": "studio",
+    "path": "scripts/build_core_release.sh",
+    "sha256": "94786043ea9fa991affc339cdc45286ee581849b7d6717e7179120bb9e10b96d",
+    "size": 1977
+  },
+  {
+    "component": "studio",
+    "path": "scripts/capture_retrieval_plans.py",
+    "sha256": "e2aec04dcb7419add8acbd4f6da5353bfad1ce70b66654a1ae2d4d966592d4d8",
+    "size": 4195
+  },
+  {
+    "component": "studio",
+    "path": "scripts/check_retrieval_stage.py",
+    "sha256": "20b18f9e19014fcdbf6d7009bc9a6ef2e49d557ba6f772d24e96b6cb3b2928ec",
+    "size": 4832
+  },
+  {
+    "component": "studio",
+    "path": "scripts/evaluate_rksa.py",
+    "sha256": "f2a77627a68a9c2be0523b46c9f0b544fcffab2793b1fc7842365cbdb2c546a5",
+    "size": 4542
+  },
+  {
+    "component": "studio",
+    "path": "scripts/index_learning_knowledge.py",
+    "sha256": "9c3f7839e0cc9a836b014652c36a8b12bfb6d02ae21b71e33b8b342d6bbd927f",
+    "size": 5040
+  },
+  {
+    "component": "studio",
+    "path": "scripts/measure_retrieval_maintenance.py",
+    "sha256": "c682606204d00011b2fb53e196b2b4d8c0716dd50b494cdbdfc1951d54db38b2",
+    "size": 1930
+  },
+  {
+    "component": "studio",
+    "path": "scripts/native_retrieval_index.py",
+    "sha256": "5f9d7c2b8ed60a88c4ffe72b890e6604588013a40d1f2c213e6ce61d2eb3d613",
+    "size": 5792
+  },
+  {
+    "component": "studio",
+    "path": "scripts/package_studio_release.py",
+    "sha256": "bf941c87562159ab5cdf342f57538456c7d5518ef34ee91449aef95168c01f58",
+    "size": 5046
+  },
+  {
+    "component": "studio",
+    "path": "scripts/summarize_retrieval_benchmark.py",
+    "sha256": "c1465eb3d0b636aeaef1ff6baf5301cbaf48dd133432928e3e3d4f54ad6c6dd8",
+    "size": 4576
+  },
+  {
+    "component": "studio",
+    "path": "scripts/summarize_retrieval_optimization.py",
+    "sha256": "b82efca05d3b090cf26e6033d34b78b4fcc6d38bf95926874531ba4667776f6d",
+    "size": 2359
+  },
+  {
+    "component": "studio",
+    "path": "scripts/verify-ui-v3.mjs",
+    "sha256": "546cf3432c018c02272e7415b2ed803f0fe3bf9ba29e7143940e02ee0a5e4ee4",
+    "size": 29397
+  },
+  {
+    "component": "studio",
+    "path": "scripts/verify_foundation_exact_shadow.py",
+    "sha256": "3f4ead6973ff7fef1cf8e4532a0ed6735defe87e088aa9171eaecc3fe9c3d349",
+    "size": 4257
+  },
+  {
+    "component": "studio",
+    "path": "scripts/verify_optimized_retrieval.py",
+    "sha256": "0c941e1233057d813365a18f9bc6c761e31c04ba0c46f9960ccfcfb501f14bf0",
+    "size": 4196
+  },
+  {
+    "component": "studio",
+    "path": "scripts/verify_retrieval_isolation.py",
+    "sha256": "e8564919121a4d01364fcf000f09e3765bf095af8614b561edb68eb37b042923",
+    "size": 4110
+  },
+  {
+    "component": "studio",
+    "path": "scripts/verify_shadow_migration.py",
+    "sha256": "282365a0311c0a396fc383e24355d243e5cda512ec262bdd2fa886ba7d62794b",
+    "size": 5168
+  },
+  {
+    "component": "studio",
+    "path": "alembic.ini",
+    "sha256": "47d8ef291fe788436dcb656aa8e126bfa6e862bd817e88497fa2a2e78cd1370e",
+    "size": 639
+  },
+  {
+    "component": "studio",
+    "path": "README.md",
+    "sha256": "dc8a3c955e81fc4ed438ec883f83a2741ccc84baac1f28e5dc9164fe75a94232",
+    "size": 15471
+  },
+  {
+    "component": "studio",
+    "path": "requirements-base.txt",
+    "sha256": "103577d54353a42ce8f0ca94830421a74c25fbb024164d4c4d23dd9e33f2d85e",
+    "size": 332
+  },
+  {
+    "component": "studio",
+    "path": "requirements.txt",
+    "sha256": "65716cbb33dd583a87388b69b4e723f4d34620e9fffc190bfdf066ae06733d17",
+    "size": 126
+  },
+  {
+    "component": "studio",
+    "path": "requirements-docker.txt",
+    "sha256": "3534dfab85500f9d96705b3d9f823359ae61ee22e721ddff0c3cbb3c4bbccfed",
+    "size": 232
+  },
+  {
+    "component": "studio",
+    "path": "requirements-release-constraints.txt",
+    "sha256": "db94b22ce8c52303b17639838cda60f2c48da29537aa6d1dfdb59502a6e1335a",
+    "size": 1236
+  },
+  {
+    "component": "studio",
+    "path": "requirements-build.lock",
+    "sha256": "65fd5e71425746f3c7a93512b99ca96e6f4864edfa44da57d224de069aff8c14",
+    "size": 85
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/auth.tsx",
+    "sha256": "3c21a2fa5009aa932279336edda46eb2a503badb3b43bbad6fbb8f872b137f8f",
+    "size": 2550
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/account/api-keys-panel.test.tsx",
+    "sha256": "e26e2db7772546c70e2dc869ecb33736a7ab05373b1bebfe2ed4a854a490e3c6",
+    "size": 5648
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/account/api-keys-panel.tsx",
+    "sha256": "7c7ed7ecb21874b354e9be50a2ac66680722080fb7b506899ccd159e65e112bf",
+    "size": 7065
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/account-menu.tsx",
+    "sha256": "c1a4ca06378e78796b872bb15860df92a309f53a40b0578de6f905a57319f98b",
+    "size": 4532
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/activity-progress.tsx",
+    "sha256": "68cc29e2e9258a6b079710158c0a3a9c1d926c2896e956cc174eda8f9d363345",
+    "size": 841
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/agent-mental-model.tsx",
+    "sha256": "a84ee40c98ea3a29261bfecf93e62b2b01dfb2bdae5da735f92d828bc8899470",
+    "size": 819
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/agent-role-icon.tsx",
+    "sha256": "f055039e21a79ca2619a7fd7cdab99c63817a3525a64e8d90ddd73ff9e979345",
+    "size": 466
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/agenttree-mark.tsx",
+    "sha256": "2cb0b3739b0669b966e377e584417c1a2127d3266ff45da7469a51d5506e4619",
+    "size": 2116
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/app-layout.tsx",
+    "sha256": "36f28524efcbf00162a9d5fb499941e6f48536c4e4c042c2b7503882c106ed1e",
+    "size": 2735
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/app-topbar.test.tsx",
+    "sha256": "f421f6958839cc872193dddc17690efe829fa3d2b8b8ae7aa4b431a95dcd66d4",
+    "size": 6712
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/app-topbar.tsx",
+    "sha256": "cf6717bd0ad1f66df67c2eebac2a614430cc1b128ed3ecc80d5fa7407eb4d0c7",
+    "size": 2595
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/approved-experience.css",
+    "sha256": "50a613837b05dc7ccf2075f98fee6072c854cc412fac0f2fd7a99bc6bd4c82f3",
+    "size": 14612
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-dictation.test.tsx",
+    "sha256": "3369c62c2ea7a56833daee7cc7a0f633de73f9226176fd89f9be7b8caa4f428f",
+    "size": 3623
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-dictation.tsx",
+    "sha256": "7b965493783c1871db7f40c1c56010a6adc5885bd318d8be0bd971af36d9164b",
+    "size": 4455
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-files.test.tsx",
+    "sha256": "1f8f5c02d5c47fc0e5f42f9ddb56ddfe60008071bb7111f17ef48ad2a8eb664f",
+    "size": 2455
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-files.tsx",
+    "sha256": "ede20c404f8d39742f83e424e952f07e8fd0b07e76c86c0387981cb1a0686c72",
+    "size": 1693
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-first/experience.tsx",
+    "sha256": "99031828dc190dd91efd15ed0194e6063d1c3dd4d36ec2fde80cdc588ed16c5d",
+    "size": 1547
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-first/layout.tsx",
+    "sha256": "9b10ba9366352bfadb0df3b9a0bf08ab8ef559d919fa7b62b2485be6bc5bd0a1",
+    "size": 6474
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-first/tokens.css",
+    "sha256": "3d33ba62260e97355856ee073627d72bd20445efabb470f3f54403298e1c5673",
+    "size": 17287
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-history-dialog.tsx",
+    "sha256": "2b2a4520eceb9c2587a23369cc54beabe2ee3774a2d5d58b309a5ba0f4383cbc",
+    "size": 3462
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-markdown.test.tsx",
+    "sha256": "b9272c2fa53d4ac71608bb877cf5b5aa2c5443800e258d7bf800a716021893ec",
+    "size": 982
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-markdown.tsx",
+    "sha256": "bb85b77bb9a9b0acba6026213137f9a0d3424675275c05ef3f51240b4f72d929",
+    "size": 652
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-requirements.tsx",
+    "sha256": "e5d309bb2d43858b5fdf80db4963af76e54b667888da8263106cc9a4de640079",
+    "size": 3946
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-run-activity.css",
+    "sha256": "2bd8d5357c3228eb240f2e6239e9e2db44b6d637a64f3323f7f8deb35393bc05",
+    "size": 5922
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-run-activity.tsx",
+    "sha256": "6375441ed6899afb1304ac31a11765ed0d2c89111de52165127af589559a8b02",
+    "size": 7010
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-team-lifecycle.tsx",
+    "sha256": "25eb90dd8a8a35fcb34ecdb89a2c937cfa6d2d61ff77fc42ec63a37ac1026e65",
+    "size": 10458
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-team-picker.tsx",
+    "sha256": "13fd7db8b37deadfaf8ea135a7b643f7bf1d6f1914f67a9ca61acf472ba91cd9",
+    "size": 4634
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/chat-uploads.tsx",
+    "sha256": "050b2a4afcab03330ed719b842db9da97c744e2d7ce46bb6d4cf97634a295799",
+    "size": 1657
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/christmas/appearance.ts",
+    "sha256": "3e1ec577331b335a732b542f6f6610b95c95e2fc9acbd6fe93d851d46608cb14",
+    "size": 3588
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/christmas/midnight.css",
+    "sha256": "dd171cf01581c17649df9896519c9e58870a135666b292b4f462a93e8cf9cb67",
+    "size": 28770
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/christmas/winter-art.tsx",
+    "sha256": "6fbf37cc3e64719bb699984f59240fc6bdcde384186b359bf035cc462874adb9",
+    "size": 11105
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/christmas/winter-character.css",
+    "sha256": "f608d695597a43d2c9a095c0a9676826426f030f53349837f9c9a30158965e32",
+    "size": 3615
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/christmas/winter-character.tsx",
+    "sha256": "ab16d0396c5810e76b23270ca3f025c76cd5897bcf97d27cbb73ddd722e77cd3",
+    "size": 3463
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/christmas/winter-environment.tsx",
+    "sha256": "712a7fa228ff0c0886e3e71551b7035663053ebced508444e81b00fe73fb7bb8",
+    "size": 6157
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/christmas/winter-village.tsx",
+    "sha256": "2d86ebfef23cb0524f6ba6a0cee5b68359f7c6b883cb4034ea07da8f413bb283",
+    "size": 1793
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/christmas/winter.css",
+    "sha256": "a7ec216c178931774d0f4840351e9444507c3bcf49bd208d7718b763569f4870",
+    "size": 29184
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/concept-help.tsx",
+    "sha256": "77812a4c5046ccdb3db66942d43852cd15ce97f950b0104764f285aa73c810e0",
+    "size": 929
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/create-tree-menu.test.tsx",
+    "sha256": "864c2434c8723de88c771ed3ea57c9b51d7d7fa749f8d0c6861dc4029612f33f",
+    "size": 2610
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/create-tree-menu.tsx",
+    "sha256": "16e277169b0230a56457deaeed7d1e56edd4b3c2887874af3bca8882d65ca292",
+    "size": 4666
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/empty-state.tsx",
+    "sha256": "d9bdc170273b00cf09659ced357cc6cc9b5fe7582afb3d6f9150d96f144eb5bf",
+    "size": 1047
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/execution-inspector.tsx",
+    "sha256": "ad4307ceab2a05afd4c308b42368b2d180edf7c8f9d3ff6567ea8d310daecf68",
+    "size": 8106
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/experience-settings.tsx",
+    "sha256": "691b2fe98d51bcb8e1cf702affc42fdded6e1c5dbf5a64a463a236a28bf35961",
+    "size": 23305
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/floating-assistants.test.tsx",
+    "sha256": "f6d4954e755bd29a34f1f20d7a774f7c3a378859c54d88d8557afe524b4e6971",
+    "size": 1319
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/floating-assistants.tsx",
+    "sha256": "2f9dc84577b2c284c618e757f56476fedf39212d3c4c0ff742c97558c54b9ae1",
+    "size": 2681
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/getting-started.test.tsx",
+    "sha256": "929dca021acd3a178c6bbb6c6c50b13dc9d209a65d32621ea4cbec1ddb9777ce",
+    "size": 9747
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/getting-started.tsx",
+    "sha256": "657ed0d765a335cb2e079f5e2f63d8d34331357d180ec0ff90b7559260c118f1",
+    "size": 9675
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/human-execution-trace.tsx",
+    "sha256": "ffc311e93590abaa892abe610fd22071c26558ecd3ee6519b30f5f1fa0d96a6a",
+    "size": 5448
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/intelligence-core.tsx",
+    "sha256": "ed988dfb7e2239cc0839b5bee670bff0e2a566f9e302e03b80146565d7eee1e3",
+    "size": 5241
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/knowledge-intelligence.css",
+    "sha256": "52ad2966ecf85cb2ce72253639b023344b16b7b7998bbb1665ff2081c8dfb1bb",
+    "size": 3465
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/knowledge-intelligence.tsx",
+    "sha256": "8da9c07213e7ed912c914ab3d6f2ade544bd69765a69a3f58d12308ae2ddb600",
+    "size": 20947
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/language-select.tsx",
+    "sha256": "1b0bd301123bbb500b8fdc4682540192720a970328739b48ca91d0aae6507c9f",
+    "size": 528
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/legacy-execution-route.test.tsx",
+    "sha256": "df552ea5657d00222911c2ffe8d4818fca564aaa75ee632394ddf443c69639a5",
+    "size": 1019
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/legacy-execution-route.tsx",
+    "sha256": "d27f01229209cf2a5d5e789fb7ddb0f0c5ff36411dede41859f2830d92add461",
+    "size": 424
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/live/execution-diagnostic.test.tsx",
+    "sha256": "05c6a4ba78280ca7ed97b58bf3a7a726ab185f02983ab3c6beeff405bf6d8df5",
+    "size": 1352
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/live/execution-diagnostic.tsx",
+    "sha256": "c222c7d13b4c53ac3dda3454a734bce846860e0f7ca7889e03d9db34058a947f",
+    "size": 7982
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/live/partial-delivery-notice.tsx",
+    "sha256": "0f44f1dce68ff06308e86de93b3a746203d2025085cb13c23dd46159f83ae5d3",
+    "size": 555
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/live/provider-progress.tsx",
+    "sha256": "e563df8c14c37b9791c474e7e03c22c93b27bca2b6feae7c24142ef04a57ecbf",
+    "size": 4765
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/live/routing-facts.tsx",
+    "sha256": "71dd63a0d3a2e0ac26a0858ad432a59f11cbf25d067269744a60ac2ba30ed75c",
+    "size": 2553
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/live/run-artifacts.test.tsx",
+    "sha256": "21f43ede3ad7401b94d96cae707636ac47f2ee6d54304bf9ce4b913c4f0fe0c2",
+    "size": 1555
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/live/run-artifacts.tsx",
+    "sha256": "14c75679ee3910377cabdd9ac791c774a2f7dfbee052a37ba1f63ca6ad87315a",
+    "size": 3337
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/live/run-timeline.tsx",
+    "sha256": "f0297b825c19dc5ec03dc6890c73c8db7553b0f9d2d4a17358f813b2e20ff79d",
+    "size": 7394
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/loading-state.tsx",
+    "sha256": "827fa9290d9fa73ae171cddf586217b83587e4f9274532ed78b26af6d0cc0aac",
+    "size": 618
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/model-compatibility.test.tsx",
+    "sha256": "26616a07758ad5fea215abf9d2d555ded14351840e1ae27a921303e6fdd3e729",
+    "size": 6764
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/model-compatibility.tsx",
+    "sha256": "403ce8986445e062f191f898ed58628b168a9a6d6ce90467c79c3805be046508",
+    "size": 10344
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/monitor/monitor-data.test.ts",
+    "sha256": "03025cdee2b70dc2b23fe2ad530cc61cf0858e9d238dd8050f6dfe659c3ef473",
+    "size": 3011
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/monitor/monitor-data.ts",
+    "sha256": "0ff5040b26bfb993c907f90f8605e94f79274d1c7a28552233b7922f24561d99",
+    "size": 6845
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/monitor/monitor-history.tsx",
+    "sha256": "0f6e8d9c658e62b00a8072c9bb581da4acffb2c7acf513f6e1d6df388bea9017",
+    "size": 3770
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/monitor/monitor-teams.tsx",
+    "sha256": "37f53a0a6fbc57048fbc5a04461a39ee37ec6b6763251ac17d56df05b6f6ee58",
+    "size": 7650
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/monitor/monitor-visuals.tsx",
+    "sha256": "2bded8d05bdeba9e062d609f80573768edfdc58e7e6c06456ec262c068ca9212",
+    "size": 19165
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/monitor/monitor.css",
+    "sha256": "1a1716b120ec6b0d7a64ea0389e7bdd04dfbe7af69757bf1515bdd6f95e79e4d",
+    "size": 12881
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/monitor/provider-stability.tsx",
+    "sha256": "ac4d1bda3915f5a8ad6522a2b1f4c900fc1ef49cad87389ae2ff3c58db0d9625",
+    "size": 2692
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/creative-scenes.tsx",
+    "sha256": "891585fb33b49c9ca3023c4880c24dd94efb0c08e05b1a18f95c14e6e3597244",
+    "size": 9288
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/creative-signals.tsx",
+    "sha256": "712fb92eb76d1667765b90f8792ba3ff63e77166c443d0ae641726816fa6c3dd",
+    "size": 3844
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/creative.css",
+    "sha256": "3adc7a556b5f0eb911da2f2c7476f65dda54004026cf980e4fcc9f1ac11e971b",
+    "size": 22988
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/motion-feedback.tsx",
+    "sha256": "202d7405ae12aea739cfcc93832ec65193220e2051c6af4428670ca3958653f7",
+    "size": 865
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/motion-preference.tsx",
+    "sha256": "4f0bfed07857c17d5cd1cb04f823b409a6994313ed17f7259a9ad5638fa1a0a2",
+    "size": 1330
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/motion.css",
+    "sha256": "68acf2119d159fcb2068eaa8d2def821a8c5102c49aa67a4b16864149a092d13",
+    "size": 18577
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/operational-states.ts",
+    "sha256": "61baf6a644b7b734c9eb12446742d63bd6aec285736e27d07e6b2f7e057552f5",
+    "size": 1751
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/preferences.ts",
+    "sha256": "8d28a9309ac4bfee106a9ff614e6c52e20abd7824bb11b687408f69e3a57e508",
+    "size": 1714
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/route-motion.tsx",
+    "sha256": "047cdee3e03d1b57571eb99c94a613e6e244d132c7ab36d282525558e0c9b769",
+    "size": 2130
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/signature-field.tsx",
+    "sha256": "026a44beb9eed2b36a51819dd9fb44dfced05dc048fbb6998b5e0763171598bd",
+    "size": 1487
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/sliding-indicator.tsx",
+    "sha256": "fd7c495c03584be20214015eda759e235c600fedf0d7e1fe65f8c2a3d8190fd2",
+    "size": 1121
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/motion/visibility.ts",
+    "sha256": "e4ecdd6ee1d5818c150cac1491e4598b0210c7745f50fb54ec20cb9e57db0481",
+    "size": 784
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/notice.tsx",
+    "sha256": "d9e4a588253ebdbf45a4d6fb2e4357150b9890684dc65931cfc904c21a8c78be",
+    "size": 1204
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/orbit-art.tsx",
+    "sha256": "1775e9d6586ad5d54c09fe5dd7afbef056024e6cd652def72e54de2ead77d257",
+    "size": 3279
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/orbit-experience.css",
+    "sha256": "9cbf9591f1871306e80c8959a5544d6d9e1d9e51e8d4e5f09374e00735cf0c1f",
+    "size": 31636
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/overflow-actions.tsx",
+    "sha256": "ce0b2f25c60d692eea7c97933c434741d99a59c305c8e01f7a6fff5827df6fbc",
+    "size": 1616
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/page-header.tsx",
+    "sha256": "bd0ca76e639237d07ba3457953fc525ebb3bed37aef989bae5f43e7827937b48",
+    "size": 824
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/playground-result.test.tsx",
+    "sha256": "be00c365a54094a48a32600e67bbcb782647ff7697d09f4752f44bacd7cb0747",
+    "size": 3349
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/playground-result.tsx",
+    "sha256": "4e9b5d5a5f76b9a769d7afbcb682e02acc7cc62528e702188ae719616b34b429",
+    "size": 3733
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/product-layout.css",
+    "sha256": "7dcaa75e90c2d1d7ff63b3184ccbd4e67def008aef1d73573068aee8bdd61686",
+    "size": 3609
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/product-metrics.tsx",
+    "sha256": "034153301dd63daa58b0be38b55ed2da0e5554c6cbef5d149cd44a21a90bc168",
+    "size": 346
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/resource-dependency-dialog.test.tsx",
+    "sha256": "7f4ed08fa37abe31f7e741e015cc9477d4e11ae8ffba00307b825679f2931ef1",
+    "size": 5573
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/resource-dependency-dialog.tsx",
+    "sha256": "af0541eb33e106983dd2f3365dcf4c693ec960245efdc4fed0cf4c9dd2da0a7c",
+    "size": 6606
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/route-error.test.tsx",
+    "sha256": "c7be67438578d32e04d7ac555f45cc219ae63a7d1b2a776f897e610223de6235",
+    "size": 1492
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/route-error.tsx",
+    "sha256": "d7624b4d9b3c3899c200620cdaa696c6b7f1108f0b7bb4950e88eb6a4f720fca",
+    "size": 1334
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/run-status-badge.test.tsx",
+    "sha256": "1b763dcd9d6f8df55c5c35e194b112e6230fe50341657096dd985049c7528ba2",
+    "size": 4892
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/run-status-badge.tsx",
+    "sha256": "bea433aab4e8e58bf06b4f0bef06126b53a5132dab386a1f24799ede03be304b",
+    "size": 1814
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/runtime-settings.tsx",
+    "sha256": "cf4a2bd7bc772484fd64c60e37ba97e7c5bed5761fd153ad78cfda002394e663",
+    "size": 10723
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/sidebar.tsx",
+    "sha256": "442d99205907059bfc73b1c323149ec6936d1a4611d069acb507aa1b5ccde748",
+    "size": 5537
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/status-badge.tsx",
+    "sha256": "b7dfbf4b63de5aa1a6bc762c49bc5a6e586b00d1bd832e7a17d9e60e31b62cc5",
+    "size": 1024
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/status-card.tsx",
+    "sha256": "837de2923b6c39976ed35086e8bf663eab8186862633f139f66db37505717d22",
+    "size": 1341
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/studio-experience.css",
+    "sha256": "703b69f22f391176856ee14157b666ea22b0476c552c6617d2d6532331685299",
+    "size": 21440
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/technology/adaptive-workspace.css",
+    "sha256": "5ab90c727292768ae7422010a38c91a414cda708bb49e8e3a8ffbb898c89209c",
+    "size": 6133
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/technology/technology-art.tsx",
+    "sha256": "181d65c1818db976b3d308a56563aa61bd2db8586b6e92f7d04c4591d0a92d61",
+    "size": 3705
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/technology/technology.css",
+    "sha256": "f7db5e09da42f42d407d4c7a22c10a2d06d6a57900de83c8002bf7d87a63a476",
+    "size": 11451
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/test-run-dialog.tsx",
+    "sha256": "def5120e1eb17da0d5e2244881d663c5cfe65067310a9876ca83af65f104197d",
+    "size": 7046
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/theme-toggle.test.tsx",
+    "sha256": "1f6056b92a432a0172931245d0516821b69a05f4677b103d08c108144ff32217",
+    "size": 3481
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/theme-toggle.tsx",
+    "sha256": "e8a89b925b21dfb0d7b0b5fecb4c2f78afea5de3fdb3333e2ce7676edcb1e792",
+    "size": 3292
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/http-tool-config.tsx",
+    "sha256": "41e19cd56339d2156aa279177f9d1dbc89f80e852bd255dd966d51ff899fce59",
+    "size": 2753
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/mcp-discovery-dialog.test.tsx",
+    "sha256": "320148707d81d39a7935959eec82850ade0860b1bc49cfd1b69bc96c7c391994",
+    "size": 2885
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/mcp-discovery-dialog.tsx",
+    "sha256": "10c29714a98d86b8b591e90ec3d9085d96fb7e68536a00fbec536dbb0a72611d",
+    "size": 5759
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/mcp-discovery-list.tsx",
+    "sha256": "e983fff708ff8a69cb3a1e0c9e892fde2876e07617f4752f1d19db93142ed3db",
+    "size": 1429
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/mcp-tool-config.tsx",
+    "sha256": "c2a1b9532aa79cad1967648118a2020e3f09950ce53d7f659018c0c2c4578de1",
+    "size": 2656
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/tool-assignment-selector.tsx",
+    "sha256": "092a6e22f628e3475443cb6e3b68d6dca2c371e5ad0fe247b928d091ab543c15",
+    "size": 1124
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/tool-card.tsx",
+    "sha256": "b870f07f42892ed9e75648422ae778259246115f2ed1fdd80797aa8675cf1a65",
+    "size": 5003
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/tool-details.tsx",
+    "sha256": "0ba281369af518260383e37e53848fe7cecae46d69da9fd472710be57c317161",
+    "size": 2886
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/tool-form.test.tsx",
+    "sha256": "2f4b80f8d7de5af202a38c965fdd914c0970d2ad03ded19e157182cd0d2737ff",
+    "size": 3771
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/tool-form.tsx",
+    "sha256": "197466f29d91922dca7fd194123f0004bb3942d4d2e49294371b6dbc01a0f5c6",
+    "size": 12691
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/tool-status-badge.tsx",
+    "sha256": "3195cfaf79ff935d588c87c88f543e0e71d6e2ec24f71e0e52eabb1d732ccb46",
+    "size": 882
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/tool-test-dialog.tsx",
+    "sha256": "bf7cf161e15fd75a98a664b32d086a1371ca15ddd21a107b3bab5dcc4e13d2a1",
+    "size": 3742
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tools/tool-type-selector.tsx",
+    "sha256": "3c885ddcafe055af6cbc1d5ccca4371a09d49bdd21967073670128f2f503e58a",
+    "size": 1334
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/trace-timeline.tsx",
+    "sha256": "c8794ee8072b7d51c61485d0b3184a77baeee510c2bfae6c844c76c52709ed47",
+    "size": 5585
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/agent-detail-drawer.tsx",
+    "sha256": "5b209efac00bca0d81e8d464cbf804abda536ed23ea714d4f7b36fd8e1af6492",
+    "size": 5564
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/agent-details.test.tsx",
+    "sha256": "dd5d6e63f2e2870047ed4555d3e74a7b3be143d7b7a97090b4846e1b2e10b1d6",
+    "size": 1818
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/agent-details.tsx",
+    "sha256": "265742753284a5bc1c40f80d9a8c1864a2e2d3af411905408fce3b15ba12cf03",
+    "size": 6513
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/agent-editor-dialog.tsx",
+    "sha256": "527d65e40cd30aebbac3794a85ad3b2c14920ec090e0003029ae4d3d17427ec9",
+    "size": 1739
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/agent-form.tsx",
+    "sha256": "782b769348d68adf6e77a575e19cb9aa732a87634198e990cb41537cad248705",
+    "size": 5234
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/agent-hierarchy.test.tsx",
+    "sha256": "5ddda8e4021f126fb608538dc7e914dba478c10adfd42b36cd0ca41315aa2247",
+    "size": 7888
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/agent-hierarchy.tsx",
+    "sha256": "941af1d32916ab0fb69de1a2b60e9d3ea8377b38144b1586d94caedc93d23b1a",
+    "size": 6410
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/api-examples.tsx",
+    "sha256": "e5c90f0bd826db60add15bc9428968a4164f058469872e47034d41f1478f111e",
+    "size": 10178
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-activity.tsx",
+    "sha256": "5ccc5134ea220bf703da2334048a62057683b4476293eb90050d207dbfa4e300",
+    "size": 5678
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-advanced-details.tsx",
+    "sha256": "35605996999c7cbed9a07d54a20e72c4dea76aaa276b8606c487120ab744f63a",
+    "size": 19859
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-blueprint.tsx",
+    "sha256": "b64ce50ff97c47c0e53f580986fa3e708d660c1e7191f01806a9d38311ef7888",
+    "size": 8777
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-job-workspace.tsx",
+    "sha256": "5a4986731e0aac3a2833ce8cfc3be4fcd1ea1ef6ebef93f5b91cfff4057bfe14",
+    "size": 27278
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-knowledge-summary.tsx",
+    "sha256": "477a1c4ed6877f0f098d260d8122d5ca2af7649e8220390e3612f337b18a967f",
+    "size": 29604
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-proposal-review.css",
+    "sha256": "2ede89c731804fc9624df311015e79dc5247c266d4c23d082fefd77777376888",
+    "size": 20272
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-proposal-review.tsx",
+    "sha256": "982e8814ffed3816cba4be75437a7bd3c7a45125f0be20a3743b1fc5f2414ff8",
+    "size": 38254
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-save-dialog.tsx",
+    "sha256": "787c8470b37ff2ce1f4c43cbfa3196a933a176e19301b9fb9f796c0d5459ac4c",
+    "size": 5370
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-save.css",
+    "sha256": "92f46ed4d0ffa717e4f61778323796d71a9466024fb4839ffcd74e9e3a8e1a7d",
+    "size": 1904
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/architect-workspace.css",
+    "sha256": "d76ad1ffbf760305b675c10aada2965036722b0845484c32364c7ac5973538dd",
+    "size": 36025
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/builder/canvas.css",
+    "sha256": "8b2a2482dbcab4980099cb4dcbeb32b59ae7fae521c4c47343ab7c93dbcfda83",
+    "size": 21469
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/builder/canvas.test.tsx",
+    "sha256": "d56f4fbd6025a5f532ae7d7bae732ccfde4fc5644f80f85353bf391d48e750b9",
+    "size": 15305
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/builder/canvas.tsx",
+    "sha256": "cf2679b268eaab0d06756b0781a44a4edd1c103d8f057a6225a131cb6e75cb76",
+    "size": 25117
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/builder/model.test.ts",
+    "sha256": "dc2265781ce07521004e89e3fba4629f4d76ea0f62a937ff5504c4aaca52ba20",
+    "size": 6178
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/builder/model.ts",
+    "sha256": "185aecb19cfcea91ee8d9a39dff28eb70cbcfa61efcaceefeb979d39d7dbffab",
+    "size": 7865
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/capability-selector.tsx",
+    "sha256": "b02042e1c2f0159fc1c3bf137f2b93bcb7e406030d33d4fccc1e0e37e0bd7aa3",
+    "size": 8274
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/connect-tab.test.tsx",
+    "sha256": "f83970fcf0db82fe19a11205c27afe347ff9f7b2b9286793dfc506636bd1506f",
+    "size": 6931
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/connect-tab.tsx",
+    "sha256": "6ec7929eea05dec6bbe2fb4a22f2487a9fa83fbdc516f09272d805ede852f3ec",
+    "size": 10379
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/delete-tree-dialog.test.tsx",
+    "sha256": "ad783309a3cce375626bcfb99b2a822650a2160e111eb5189859251a366d401b",
+    "size": 2127
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/delete-tree-dialog.tsx",
+    "sha256": "1f09ab19f1b5ff6b17dbf67ac1b6828e3fcfaf822bc5113b602bd239dd04b073",
+    "size": 1465
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/learning-evidence.css",
+    "sha256": "8f8e41b7e5df42c6e27965b259aaa247b2ebec682c01ba97f97040474f33be05",
+    "size": 12742
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/learning-evidence.test.tsx",
+    "sha256": "a4e996f0d61782b8c49a1b056c00c4393e36fa0a43c602d0629005d37ae20153",
+    "size": 5123
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/learning-evidence.tsx",
+    "sha256": "266e7cf3837e435dedae8839848575d5b7cddc592cef742aff390f5435270ce3",
+    "size": 18621
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/learning-research-workspace.test.tsx",
+    "sha256": "ae4387ffb93911ec19dfa43482fa50100d6947d93e0701edd83475c3debe4a3c",
+    "size": 13154
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/learning-research-workspace.tsx",
+    "sha256": "6b5c189aa5a1eb6ea99c3eaa2de36890c0c6691cf00d5fbb07f386cd64083c37",
+    "size": 49595
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/learning-workspace-stepper.tsx",
+    "sha256": "dab1f30f434be75954fd6ed84e18e4b17f33dc2e8fc6fd55b95bfa7276c99fec",
+    "size": 17205
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/manager-card.tsx",
+    "sha256": "59e53cb79183e0b41752279b0e66eb81fee8fde11695d0ad62366d0ec080c19c",
+    "size": 1718
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/phase-8c5-parity.test.tsx",
+    "sha256": "7c210451240ecb68c72eed00d3c963b5f498a157a1d8be89cac256187d68352e",
+    "size": 3675
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/phase631-master-ui.test.tsx",
+    "sha256": "375abc63ebae3fdc9c700ee4abf9dac64f6aa9d493ab8b7ef3f32a22a57ff196",
+    "size": 24499
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/provider-model-selector.test.tsx",
+    "sha256": "60dd283d23bf5bb9b3a889379aa197daac4c862c4219b724f14dd0dbff5f309f",
+    "size": 3382
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/provider-model-selector.tsx",
+    "sha256": "0b24ae37249fc039455aa69473a1544f4fb2d5a4b4982fedc2fe2c362c71bcee",
+    "size": 8474
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/rksa-evidence.tsx",
+    "sha256": "828c5ea71056d17d215407f338609e89a4dfbbac60488f7bbe6633cbfe8d92d2",
+    "size": 13172
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/specialist-card.tsx",
+    "sha256": "89ffcea49349a65fa69e4bd5b99b15ebdb619581b83cea9ac8445ceda3310f37",
+    "size": 1191
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/team-graph-layout.ts",
+    "sha256": "184b3a41a0a5484f57a89e0cc774016e6a290631c4a183b20632db780ec5b97e",
+    "size": 3556
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/team-saved-notice.tsx",
+    "sha256": "f144dbaa272a87e67a3fc0873a9cb5e16a4e143934268f1b5dc5dcd685d00a7a",
+    "size": 967
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/template-tree-canvas.tsx",
+    "sha256": "a42e83423c6512132a83e2d98168724890e002bf0d6154592be2769aae98b9ba",
+    "size": 5528
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/tree-ready-edit.test.tsx",
+    "sha256": "5db30ee4fece8fdd5b2e3891e8c020df77c80a800cb46311e1a14e937083dcb5",
+    "size": 2440
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/tree-structure-preview.tsx",
+    "sha256": "587aa8a8d1dfbaca72f3da8de4c696e50362f685eed504d1f4a65a460d30dd06",
+    "size": 2815
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/tree-summary.tsx",
+    "sha256": "ae065d323983377d63be609f3dfc29e8628f6db8f7597992ef6f0a046dc77439",
+    "size": 3325
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/tree-wizard-lan.test.tsx",
+    "sha256": "7dab8e2e2f054a65a20faa37f33707b3dfa3c227179cdcded5a7a86bb7c1953f",
+    "size": 3084
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/tree-wizard-presentation.test.tsx",
+    "sha256": "3cf69ee159b3399fe5ac209dc1744cf6c9901387094955dd1dc93ee56fc1a27c",
+    "size": 2789
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/tree-wizard.tsx",
+    "sha256": "37c7be1f24876729eab5403e4f48c1a495db8a750214de713f9061eb0ae118f4",
+    "size": 28826
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/types.ts",
+    "sha256": "2e678400aab917bac62acaa5164988d1867623405439a03a3c3437bb1b416d39",
+    "size": 9384
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/validation-panel.test.tsx",
+    "sha256": "6f6afe8c9b0344485da8ec17c52f01f10d8f86f0a95548d30144cf58c40732b7",
+    "size": 770
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/validation-panel.tsx",
+    "sha256": "cd819eb383f8925bd9e42c94b218fcfbbaaa053517ad58ec7548c8641138d479",
+    "size": 1962
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/webhook-ingress-panel.tsx",
+    "sha256": "b7079f661d9330e498f49ba3e04e633d6ae2150f2f11cffafdece3483910e788",
+    "size": 5686
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/tree/wizard-stepper.tsx",
+    "sha256": "2ebded87b71e6ee1b1aff0f9dee3497999f921df1627f59f62cd244a7464170f",
+    "size": 1615
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/badge.tsx",
+    "sha256": "3a4dbb18af1b1fecbc18560215768baf02d2533cbbb49db47b3109d962f1e324",
+    "size": 1084
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/button.tsx",
+    "sha256": "29d4befdf3d8a0e1beac982b888af1aeda7e4d11d1526cf339600d4f1facdb15",
+    "size": 1715
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/card.tsx",
+    "sha256": "1f9ca30358ac2239a36e5c5c365444032226bc2bb44535e453a29797a202b484",
+    "size": 1099
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/dialog.tsx",
+    "sha256": "46dc6cb48cb286244115f0dcbe382f98247cc136c64134b4328281df4a1a189f",
+    "size": 2499
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/input.tsx",
+    "sha256": "93e6735f9836fee4e7cd99512ab94d540fb60bdd7a4415ff2675955cd2c7e5f4",
+    "size": 729
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/label.tsx",
+    "sha256": "6abf1e5af2bc6db524f700a2f14a857fa30d0d633b2c623d60cefaac21444258",
+    "size": 277
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/select.tsx",
+    "sha256": "fc7c12894169a24a74835a79731d4aa5d7cfd52aacbcbce72756b9dba7e17303",
+    "size": 977
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/skeleton.tsx",
+    "sha256": "d80501607bd647872e77583c7484f93415659811dba64bcf771eaa224945ad82",
+    "size": 272
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/table.tsx",
+    "sha256": "72d378f633a8e7fe5f89445eda82ada80f95e891b2eff856322fcd3d27dfb9ad",
+    "size": 1374
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui/textarea.tsx",
+    "sha256": "db2947f9e1935079562f3519977eafb85cfe16658a97708d66c122dc5005707c",
+    "size": 738
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/ui-language.test.tsx",
+    "sha256": "1625c1cacc5e881836817d3b17971d7967f482976be7aadf57a2f38a7311ff0e",
+    "size": 4319
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/user-workspace.css",
+    "sha256": "a351658505d75f3dc1873a16c364e38d82ef5c38a499c8876248f457dea05032",
+    "size": 13635
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/welcome-dialog.test.tsx",
+    "sha256": "33046e436d0b4072a457055eb8edf34495ba5debc8fd4910118681d71460af9a",
+    "size": 5029
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/welcome-dialog.tsx",
+    "sha256": "62f071a8954d6a171ce3ff3ec1979696751ab72caab12ffd7cab164192eca421",
+    "size": 2487
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/workspace-apps.tsx",
+    "sha256": "5011125e0946b024b67830e0916d3a6dde3dfefe22c272b435c5a2d28a1884b1",
+    "size": 2348
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/components/workspace-refinement.css",
+    "sha256": "c812fb3c6b5477594ef1eb9c87fb6f9895be01c5cb215bf3692fd21f6247e90e",
+    "size": 16367
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/i18n.ts",
+    "sha256": "6dacf934feef59bba763d9007ac8a84ccce1994d9e48e6673cafab170530c64b",
+    "size": 1366
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/index.css",
+    "sha256": "c28378367053aaa191a7180a283418bafc6cbb6a046de34d7fa98443911bef7c",
+    "size": 22478
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/api.ts",
+    "sha256": "d3f25c0e9f36621397144d7591592123bccff9174decc6e23a741d77bc2c5c9d",
+    "size": 83764
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/architect-save.test.ts",
+    "sha256": "cb24329801faa03355d176e057f87b09c202cbb5e96314b0fd5c125d1c7cd804",
+    "size": 5151
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/architect-save.ts",
+    "sha256": "c71a11669e14092203c9a1327543f71bdcdb3d3c00ca2bf95da9b2ce102293ba",
+    "size": 6371
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/chat-activity.ts",
+    "sha256": "342e0091e893b8834b3c48439589b366f8d7dd9a6fe5bb4ae7f05843fc805d55",
+    "size": 4276
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/chat-drafts.ts",
+    "sha256": "9bd979e6ca1230505052d54d5f56a95b12c03e487ce13ee8f7f995737dcaa54c",
+    "size": 694
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/client-id.ts",
+    "sha256": "033acbc1f3d8e523004a3858ca533fce37b2440bcebda618a353e856ad918fe6",
+    "size": 1052
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/creation-navigation.test.ts",
+    "sha256": "610c87897c498d4bd3d5921ac5a36e11fc4dfc194e311c67dbf3180e84673b07",
+    "size": 1293
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/creation-navigation.ts",
+    "sha256": "90b84ae3dbf2b3b15d90cfe33901ababef60874dda8f4693b9e26c9aaaf9b86b",
+    "size": 2081
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/learning-presentation.ts",
+    "sha256": "0e6c1de38865321d0144baaf6bdcbd04fd2a44db83247e46f5ae243e8912ce1c",
+    "size": 1015
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/model-role.test.ts",
+    "sha256": "d1f1f50d8d1b341896132883a9ad934ac81c2f9a2e320b3cad2f4006c8f8858a",
+    "size": 1614
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/onboarding.ts",
+    "sha256": "689c7bc62be9147c60d6ca990388211e8dbed6c4b76a4c2dfa9ce402808d1b99",
+    "size": 1328
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/playground-execution.test.ts",
+    "sha256": "776d0ca758646af444c6cef48f17b43967ed21fa3cbeb235d8a82fdc050dadc2",
+    "size": 5516
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/playground-execution.ts",
+    "sha256": "d27eb7c9b7d3c32d180fff93fd6cc69611860b8b7878c20ca492d2f4aee78c73",
+    "size": 4961
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/provider-models.ts",
+    "sha256": "c9b9d370bf0fae2a11eacaed719b77f9b76244ea5d613d61609bd6bef15860a2",
+    "size": 4752
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/qualification-progress.test.ts",
+    "sha256": "3c6a693141ababb42f66f81959d529aed0e6ebb61452849eee4cb3ed4604e3d8",
+    "size": 2568
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/run-live.test.ts",
+    "sha256": "e963eae08422c42b434afdde3b73d901cba14cf77b422d26783e70b7240d6458",
+    "size": 5030
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/run-live.ts",
+    "sha256": "291e51f1cd9c126f85d74af1c096e010680508ff079d6a6d3930534b6f0a34f7",
+    "size": 5657
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/run-presentation.ts",
+    "sha256": "4a050a74aa47da3fce6d87a3970d684a6c18ed7e15da8584594300e88e9e96de",
+    "size": 2414
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/trace-activity.test.ts",
+    "sha256": "c2b1bf28c92111c4b31f746ebe060a1ae61edb60bf5095a8cfc562f886a75e0c",
+    "size": 4513
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/trace-activity.ts",
+    "sha256": "8fc9ae3625c726430d7bdedf7daf53d4035c41c7aa94d95393b1a037104eb1f5",
+    "size": 10470
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/use-playground-run.test.tsx",
+    "sha256": "fcc93e3b489ffbd6ed40258f5911a3017bea543c55ed353229545e3546d16759",
+    "size": 4774
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/use-playground-run.ts",
+    "sha256": "dfcc4a8ddd9bcb321a387c1f1bb6ad0770135a0a38f3ddaac9ba6e28aab77ace",
+    "size": 6051
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/utils.ts",
+    "sha256": "7c8c3dfc0cdd370d44932828eb067ef771c8fe7996693221d5d4b90af6d54f2d",
+    "size": 166
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/welcome.ts",
+    "sha256": "91f8e6c8d7b1f0e2e435503f0da2d33ba9e371b5eaa48fbd890042f146fcd186",
+    "size": 1328
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/lib/workspace.ts",
+    "sha256": "ea3f95f6d2a0883cc4b2eafe5cf38df225f9ece984d616676f70c6ee0cf74b50",
+    "size": 1280
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/locales/en/translation.json",
+    "sha256": "7dfe8584bf7baf9dd5ec5a9d55df4aa8201b388d6fbccfeedf4723f7aaa9ad0a",
+    "size": 245205
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/locales/th/translation.json",
+    "sha256": "2d6e3478ce16446671ff3a17052dc99500177c5a680f0c42ac31b7c8a78a34af",
+    "size": 413221
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/main.tsx",
+    "sha256": "02c2f79baa999284ac220769c41284ac86b0aa07e2cf63711038ce21a978a218",
+    "size": 1539
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/account-dashboard.test.tsx",
+    "sha256": "a27d2b119bc04acb36cd217fb48e49f76c4892f6b6b973cde52cb3312c47b57b",
+    "size": 11308
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/account-page.test.tsx",
+    "sha256": "f7a223fa00fe4db721d93a3f3e20a0b405aab349ce7bfca1f14af535a9690226",
+    "size": 3986
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/account-page.tsx",
+    "sha256": "21bf24f40343fb81c81c721dd6f496615c5764fae6718091b94cf277ded7c800",
+    "size": 9140
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/administration-polish.test.tsx",
+    "sha256": "f5f4866e0f876234c8af56d049f892289c213b392444241fa0bc9bb8afe18c03",
+    "size": 3704
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/auth-pages.test.tsx",
+    "sha256": "10dbfabf173486007747c22b39fdb4956aa71593372b3666e31dec98744201d8",
+    "size": 7926
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/auth-pages.tsx",
+    "sha256": "9bfae611e9c80e8556185f0d4425127405e45c3074751a393e990c9b510ec1ed",
+    "size": 5451
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/dashboard.css",
+    "sha256": "72b2035cd033fcb5b04880b441811753d2cf3be8f78e8603f59687ca787c82a4",
+    "size": 7025
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/dashboard.tsx",
+    "sha256": "4e9e604d1993da2af47ed16a5cd9462a8a7c6745583e4410130fc8b280596197",
+    "size": 114
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/getting-started-guide.test.tsx",
+    "sha256": "cc0876c24c6dd2f03d020b523e6d86c3e374a8e1e3bfba1daa72320c1a0056a1",
+    "size": 2468
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/getting-started.tsx",
+    "sha256": "9ee522b8174e5babd19617f02a01f236feed940c635417cbba4ebe43b6f6a292",
+    "size": 4991
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/learning.test.tsx",
+    "sha256": "78b2f0d0a71193c07721c8a625c39fc56c7df4e91cb3b1a40fdb37068251d0ac",
+    "size": 2924
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/learning.tsx",
+    "sha256": "06b6e32e7746b863c2f48ba2536259782446bff64ac39a07e2b1b8de7023bca0",
+    "size": 21673
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/legacy-my-trees-redirect.tsx",
+    "sha256": "bcea9a07ddd787b754d9e48840f08e93efcbf67ea3fdc0b395355e754e1e7125",
+    "size": 145
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/limited-dashboard.tsx",
+    "sha256": "924039c0e68e798e5fc56bd693b1e35dd546f6f85a262fce6247833636789ff8",
+    "size": 5572
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/onboarding-empty-states.test.tsx",
+    "sha256": "3c5cc7045c9814b17a715da74f9a656846878423980d6d11e3526b248ac0928d",
+    "size": 2861
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/placeholder.tsx",
+    "sha256": "655575e8e25e74e9127d8d3190db3828d6e99db566bb72a425473daa6ec6fc82",
+    "size": 673
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/product-settings.tsx",
+    "sha256": "5e9ea349dc18c7694b83ba7b09461d0c8ab55e19c1378a423418714de2a94818",
+    "size": 3716
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/providers.test.tsx",
+    "sha256": "d2aaadf83f5f5b7cb061fe03e96a0c8ce375c71ee94fb526cb850610b70e0385",
+    "size": 26034
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/providers.tsx",
+    "sha256": "1ac417a8d11f2f0b1ea10eefd119ea69e0431c56ef21a1716bedafc28ad67952",
+    "size": 38998
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/qualification.tsx",
+    "sha256": "6bbcaa7741edb95f79c2766cd952d74311629213d8ff31f59a5b0845f4bd6a44",
+    "size": 9293
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/runs/run-detail.test.tsx",
+    "sha256": "62f717eb5b0ed9ff18097fad8ac05d800651dd46d0921105052f4cbfffa34622",
+    "size": 8778
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/runs/run-detail.tsx",
+    "sha256": "c8dd1a7f42d771feb24258cd47e0b1758e2bee3ddea1217887d910f366f97654",
+    "size": 19586
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/runs/run-list.test.tsx",
+    "sha256": "f195bc0720902de400d83bfa86d2741a4fcacf46e548f38e36b0bc1ac0b7fb2a",
+    "size": 3548
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/runs/run-list.tsx",
+    "sha256": "4371f18c04fc6c147ba181ac6d37b843a066475aa67a139683459d3947f92cb1",
+    "size": 8811
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/runs/trace-list.tsx",
+    "sha256": "a86f4cbe73bae7eefe42255bf717e9cc905f5a6117083a8958f493330984bbbf",
+    "size": 133
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/secrets.tsx",
+    "sha256": "050761e14f9f9a5584598fc284c148ad3b7b897335e90e1004332f590fc9a23e",
+    "size": 11295
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/security-events.test.tsx",
+    "sha256": "328b67e6aca22e2c523d5d1bbbff5671c80bc13ddf0437ad085ea75d55c307fe",
+    "size": 2558
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/security-events.tsx",
+    "sha256": "832275ac0bb686d1cbbbc1cded574e392e9a652c99f866e51bd45ca32c1ba7e2",
+    "size": 7546
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/settings.tsx",
+    "sha256": "8391da7207f3ec28d2248922e3522eea2d765e14a675a2207fb45462842a7dd4",
+    "size": 6808
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/system-health.tsx",
+    "sha256": "65a42059404243e74e6a111cefbdb13178256c3330f050a8fbeb99f2e6fac3bf",
+    "size": 7169
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/templates.test.tsx",
+    "sha256": "447cc6cf383227267d44bb2607c1529b1e31764980332d69759cfa4c7393e654",
+    "size": 5984
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/templates.tsx",
+    "sha256": "29a958b95511bc500a926d83ada8260cec2ca1982834e034085c440a7e717611",
+    "size": 15506
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/tool-catalog.test.tsx",
+    "sha256": "db05e94a077c8169d3ef8efb60924b8a2670a6ae41e8134dc7ca9e416dc87b40",
+    "size": 3968
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/tools.test.tsx",
+    "sha256": "a479d2e6d3331b5d6c8060d4ba7edbf7115d78af6db463ee57b61efe10c5dff8",
+    "size": 8474
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/tools.tsx",
+    "sha256": "016bf8308d172614d132c9e62c42fcf1c3fff68be066997be63c3218f129887b",
+    "size": 28054
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/team-architect.test.tsx",
+    "sha256": "0eacf17d78e44f911aaa985a4cda87ddce5bef2250a81b8c2ecdc6a699c8aefe",
+    "size": 20512
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/team-architect.tsx",
+    "sha256": "7ea9b58a0a8186a26cf64585d5fe96f3f05badfd5cc8d7d4e994b010a75efca0",
+    "size": 47759
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/template-setup.test.tsx",
+    "sha256": "cff5e9ba4ebed8ee3b52bb18223556d8d4e0c38e857b61a4e9409a2397dfe06b",
+    "size": 17516
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/template-setup.tsx",
+    "sha256": "767fc7c8fde411f580d5cf576c981f8ce28e23cdd2662274760d4861a986347b",
+    "size": 34550
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-builder.test.tsx",
+    "sha256": "415fc07f18de06556ee6ead69c4702cbce2ec7f1a39efa8a958eb06af26d80d8",
+    "size": 15409
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-builder.tsx",
+    "sha256": "b30d0dfd6868fb968ba2e18a0f347cb0fa70812b368cdd49e9917d70f7af1d08",
+    "size": 50510
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-detail.tsx",
+    "sha256": "a92cb0399731f3251a955772004227c1a13674b3960b7679009bf02b071cd1cc",
+    "size": 17842
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-list.test.tsx",
+    "sha256": "8d01a3cfa2fd00a5916fb72fef265ebd78ea585c7d98a4ad7e53ba7629517769",
+    "size": 5032
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-list.tsx",
+    "sha256": "000231adfc165ac8f4bde749dea1cb9c0ffe70f3e91a7af741f986505053d9d3",
+    "size": 11845
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-live.test.tsx",
+    "sha256": "118f0450e4b9f1c6a043121480f76ea591337237e96cd27ee74575ab896661f5",
+    "size": 8170
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-live.tsx",
+    "sha256": "41f7597d6114b140103d65dd636ddbc1001a76694db2ca6e2f5bfbf22b55e512",
+    "size": 9855
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-playground.css",
+    "sha256": "5d178acbcf96a2182eeed2721b0fc589a2ab9002c6bc6f016cba358e829b6d39",
+    "size": 5544
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-playground.test.tsx",
+    "sha256": "425991ae43db62f436b1cef97ea6d498dceea7a7ea4ecc41c5e19a9a919b506f",
+    "size": 10230
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/trees/tree-playground.tsx",
+    "sha256": "892eacec15f017dae0f4c6a4d02e5b9afe3ee76470a1ab99e6a7ef7905062c52",
+    "size": 20684
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/user-chat.tsx",
+    "sha256": "0cf193c58e36d155dab6e391d7b4a2bd948080d4254cf4a3e0287e0b161c4ebc",
+    "size": 54937
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/user-workspace.test.tsx",
+    "sha256": "9ed301bb74e211d6e435c9e798cb5a33035ba86f064edc1886405e6d4a1244dd",
+    "size": 25733
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/users.css",
+    "sha256": "4d467041d8d96b0dc5cf26261a4bc7699131f455cb3c4e7c9c5639272b0e5cf2",
+    "size": 4857
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/users.test.tsx",
+    "sha256": "beb50f751ba065717f2c236f003a96a5c7ccf65a27c3fedb212263b01d08cfe6",
+    "size": 12229
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/users.tsx",
+    "sha256": "98778015668a50550d47775ae70fb2ae50bea320670cf219baf3b0de9b262929",
+    "size": 18072
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/workspace-chat.css",
+    "sha256": "0186021d8a4df38fdb4cd7221dd6e8152c6d99b8e78f35d78db053718eb814a8",
+    "size": 13692
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/pages/workspace.tsx",
+    "sha256": "aea4ee468eaf59bcdda7eb8bffa7b27455d5cf37c249a68f72cae60601de0283",
+    "size": 12242
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/router.tsx",
+    "sha256": "83c9668725a18b4f64322d6ba626257897f677c51c3e65bee8cc93e6acb0bb2e",
+    "size": 8644
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/test/setup.ts",
+    "sha256": "9f3eaad766d179304b9d6e2be8b03a549b56bccc516ad78b188da5a5c687ed3e",
+    "size": 514
+  },
+  {
+    "component": "studio",
+    "path": "frontend/src/vite-env.d.ts",
+    "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+    "size": 38
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/aurora-village-small.webp",
+    "sha256": "1549138cde8ff9c1ac8dbf1ae220c005f383df47b9a829a24f320147ab5f4e3e",
+    "size": 41442
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/aurora-village.webp",
+    "sha256": "a8b70445bf6f40d72d0d0552bd47c4ca013cfc99cfceb3aacf670dfe4235ce4a",
+    "size": 124810
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/garland.svg",
+    "sha256": "350099bf624c2b802569b16fc731b185cca5ae51ea3aef74e0b957e78a8f3c77",
+    "size": 2459
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/midnight-foreground.webp",
+    "sha256": "d7b231af403916e2f0265b37a06fa44dd9c5ea4f3b31e4efac575760c3b2a83e",
+    "size": 106570
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/midnight-village-small.webp",
+    "sha256": "765c20f38f52f3cf1836c4e9fcbda39f3a5a4da700b5f6112ffa911894af7948",
+    "size": 109880
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/midnight-village.webp",
+    "sha256": "e07236316dfebf67e7f4552a6a832b8e057b8d5a29e782153ff4e7c93634309d",
+    "size": 328778
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/santa.webp",
+    "sha256": "9c036ab683117391aab44052846369eda5510447d6588421c27eeb63b75f5904",
+    "size": 41834
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/sleigh.svg",
+    "sha256": "a46d5953e37f3c8e9e607a2709c2f8f090cc02ad6d02c947f5620a3145bf4985",
+    "size": 1721
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/snowman.webp",
+    "sha256": "afe11e20aff0f8c05d4506590b81ba4ea99b3dbad456646b3a0c941aaafc1cfa",
+    "size": 41302
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/christmas/tree.webp",
+    "sha256": "01a1743a879868320eae3dbb37f1a7337446ea07d074803887a8b820b570f88f",
+    "size": 145810
+  },
+  {
+    "component": "studio",
+    "path": "frontend/public/favicon.svg",
+    "sha256": "da50d1e5449ae9baa2ff0f79fe85f0855dfd8f87e624a74a2a9264bfb2c1fd3c",
+    "size": 394
+  },
+  {
+    "component": "studio",
+    "path": "frontend/index.html",
+    "sha256": "d5e4e8d777913f82ef61f9cf3d9dca4cfbb97c1bc993c2d864347adc154c32a6",
+    "size": 532
+  },
+  {
+    "component": "studio",
+    "path": "frontend/package.json",
+    "sha256": "4231662c6a49b73aa0c0515ec084b00cf1f3a062b7d65484651f0ede59389ca0",
+    "size": 1274
+  },
+  {
+    "component": "studio",
+    "path": "frontend/package-lock.json",
+    "sha256": "5712ac72f4b214cf1ffd2cb16d550bfb1a426485289bf1bb154414f260228aa8",
+    "size": 210551
+  },
+  {
+    "component": "studio",
+    "path": "frontend/components.json",
+    "sha256": "ccb7dfa874dcbafa1fa17feaaa9f140d52548782110142f13157790d7d0d3fb0",
+    "size": 388
+  },
+  {
+    "component": "studio",
+    "path": "frontend/tsconfig.json",
+    "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808",
+    "size": 119
+  },
+  {
+    "component": "studio",
+    "path": "frontend/tsconfig.app.json",
+    "sha256": "18129057aeb10af08316840a83a9d0d68e545e2243ea913cd517133dd5f9bb7d",
+    "size": 645
+  },
+  {
+    "component": "studio",
+    "path": "frontend/tsconfig.node.json",
+    "sha256": "2fba2f25e1859f193b54edef5d2d2cd08cae2a37fab64c08699f6f8672bea2cc",
+    "size": 413
+  },
+  {
+    "component": "studio",
+    "path": "frontend/vite.config.ts",
+    "sha256": "8f01cd21eaac4a838b770a1bc705380c6fdafb9220ff5ce2ad9f659d67034bdc",
+    "size": 852
+  },
+  {
+    "component": "studio",
+    "path": "frontend/vitest.config.ts",
+    "sha256": "62b3d009846aeb4def5221fb018d24f44fd021853882e7322ee339f8115251ff",
+    "size": 448
+  },
+  {
+    "component": "studio",
+    "path": "frontend/Dockerfile",
+    "sha256": "79b619a8281cdcab5698ff7fcf4b0daa4c93fa5daf8eb7c3b9345ca666e0cf03",
+    "size": 377
+  },
+  {
+    "component": "studio",
+    "path": "frontend/Dockerfile.railway",
+    "sha256": "96e9982b1925d7e14ad189ef5da23dbd299a9350185143d9f9b696797b28c927",
+    "size": 728
+  },
+  {
+    "component": "studio",
+    "path": "frontend/nginx.railway.conf.template",
+    "sha256": "2f9828e485fc0c27d89f62a81073ac731b92b60ed8ea2cdb7c81eabfaeecc0a2",
+    "size": 704
+  },
+  {
+    "component": "studio",
+    "path": "frontend/start-railway.sh",
+    "sha256": "7824d5a4145fe03c1aa92bb9d7bc05c0a48e5dd397d70b1bf858e303ac6aa7b7",
+    "size": 522
+  }
+]

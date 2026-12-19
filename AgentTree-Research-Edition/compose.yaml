@@ -1,0 +1,64 @@
+name: agenttree-research-edition
+services:
+  research-db:
+    image: pgvector/pgvector:0.8.7-pg16@sha256:484e838076e04939d27d3e176e91c86eea96236126023be8d3059761122e579f
+    environment:
+      POSTGRES_DB: agenttree_research
+      POSTGRES_USER: research
+      POSTGRES_PASSWORD: ${RESEARCH_DB_PASSWORD:?Run start-research.sh first}
+    volumes:
+      - research-db:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U research -d agenttree_research']
+      interval: 3s
+      timeout: 4s
+      retries: 30
+  backend:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile.backend
+      args:
+        BACKEND_BASE: ${RESEARCH_BACKEND_BASE:-python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64}
+    depends_on:
+      research-db:
+        condition: service_healthy
+    environment:
+      AGENTTREE_STUDIO_DATABASE_URL: postgresql+psycopg://research:${RESEARCH_DB_PASSWORD}@research-db:5432/agenttree_research
+      AGENTTREE_STUDIO_ADMIN_USERNAME: ${RESEARCH_ADMIN_USERNAME:-research-admin}
+      AGENTTREE_STUDIO_ADMIN_PASSWORD: ${RESEARCH_ADMIN_PASSWORD:?Run start-research.sh first}
+      AGENTTREE_STUDIO_ENCRYPTION_KEY: ${RESEARCH_ENCRYPTION_KEY:?Run start-research.sh first}
+      AGENTTREE_STUDIO_SECURE_COOKIES: 'false'
+      AGENTTREE_STUDIO_DEPLOYMENT: local
+      AGENTTREE_STUDIO_ARTIFACT_ROOT: /research-storage/artifacts
+      AGENTTREE_STUDIO_RUNTIME_STORE: /research-storage/runtime.sqlite
+      AGENTTREE_LEARNING_OLLAMA_ORIGIN: ''
+      AGENTTREE_LEARNING_EMBED_MODEL: ''
+      AGENTTREE_LEARNING_SEARXNG_ORIGIN: ''
+      RESEARCH_OLLAMA_ORIGIN: ${RESEARCH_OLLAMA_ORIGIN:-http://host.docker.internal:11434}
+      RESEARCH_OLLAMA_MODEL: ${RESEARCH_OLLAMA_MODEL:-}
+    extra_hosts:
+      - host.docker.internal:host-gateway
+    ports:
+      - '127.0.0.1:${RESEARCH_BACKEND_PORT:-8098}:8000'
+    volumes:
+      - research-runtime:/research-storage
+    healthcheck:
+      test: [CMD, python, -c, "import json,urllib.request; assert json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/system-health', timeout=5))['status']=='ok'"]
+      interval: 5s
+      timeout: 8s
+      retries: 30
+      start_period: 45s
+  frontend:
+    build:
+      context: .
+      dockerfile: ops/Dockerfile.frontend
+      args:
+        FRONTEND_BASE: ${RESEARCH_FRONTEND_BASE:-nginx:alpine}
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - '127.0.0.1:${RESEARCH_FRONTEND_PORT:-5198}:8080'
+volumes:
+  research-db:
+  research-runtime:

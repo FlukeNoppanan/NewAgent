@@ -1,0 +1,42 @@
+
+==================================== ERRORS ====================================
+_____________ ERROR collecting tests/test_delivery_finalization.py _____________
+ImportError while importing test module '/research/core/tests/test_delivery_finalization.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+../core/src/agenttree/orchestration/backends/langgraph.py:42: in __init__
+    graph_api = importlib.import_module("langgraph.graph")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1310: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1324: in _find_and_load_unlocked
+    ???
+E   ModuleNotFoundError: No module named 'langgraph'
+
+The above exception was the direct cause of the following exception:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../core/tests/test_delivery_finalization.py:197: in <module>
+    @pytest.mark.parametrize("backend", [SequentialOrchestrationBackend(), LangGraphOrchestrationBackend()])
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../core/src/agenttree/orchestration/backends/langgraph.py:44: in __init__
+    raise BackendDependencyError(
+E   agenttree.orchestration.backends.errors.BackendDependencyError: LangGraph backend requires its optional dependencies; install with: pip install "agenttree[langgraph]"
+=========================== short test summary info ============================
+ERROR ../core/tests/test_delivery_finalization.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+7 deselected, 1 error in 0.46s

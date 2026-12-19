@@ -1,0 +1,16 @@
+ARG BACKEND_BASE=python:3.12-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+FROM ${BACKEND_BASE}
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PYTHONPATH=/research/studio:/research/core/src
+WORKDIR /research/studio
+COPY core/ /research/core/
+COPY studio/requirements-base.txt studio/requirements-release-constraints.txt ./
+RUN python -m pip install --no-cache-dir -r requirements-base.txt -c requirements-release-constraints.txt '/research/core[providers,mcp]'
+COPY studio/backend/ ./backend/
+COPY studio/alembic/ ./alembic/
+COPY studio/alembic.ini ./alembic.ini
+COPY ops/bootstrap.py /research/ops/bootstrap.py
+COPY research/cases/ /research/experiments/cases/
+COPY research/scripts/ /research/experiments/scripts/
+RUN mkdir -p /research-storage/artifacts /workspace
+ENTRYPOINT ["python", "/research/ops/bootstrap.py"]
+CMD ["uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000"]

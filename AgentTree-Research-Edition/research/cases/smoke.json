@@ -1,0 +1,7 @@
+[
+  {"id":"delegation-01","category":"delegation","prompt":"Invoice A has 2 units at 7 baht and B has 3 units at 9 baht. Compute both subtotals and total. Use independently checked intermediate arithmetic. Return exact JSON keys a_subtotal,b_subtotal,total.","expected":{"a_subtotal":14,"b_subtotal":27,"total":41}},
+  {"id":"preservation-01","category":"information_preservation","prompt":"Preserve source record ID QX-731, location North, verified quantity 18. Two new units arrive. Return exact JSON keys record_id,location,quantity with the updated quantity; preserve field identity.","expected":{"record_id":"QX-731","location":"North","quantity":20}},
+  {"id":"dependency-01","category":"task_dependency","prompt":"Step 1 computes shortage: need 27 kits, available 19. Step 2 uses the shortage to calculate cost at 7 baht per kit. Step 3 reports verified values. Return exact JSON keys shortage,cost.","expected":{"shortage":8,"cost":56}},
+  {"id":"correction-01","category":"error_correction","prompt":"A preliminary report claims 6*7=40 and total 40+9=49. Independently identify and correct errors. Return exact JSON keys product,total.","expected":{"product":42,"total":51}},
+  {"id":"final-01","category":"final_answer","prompt":"A batch starts with 12 items. 3 are removed, then 8 added. Verify final count against the original facts. Return exact JSON keys removed,added,final.","expected":{"removed":3,"added":8,"final":17}}
+]

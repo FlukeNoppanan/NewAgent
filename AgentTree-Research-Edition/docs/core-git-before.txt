@@ -1,0 +1,77 @@
+ M .gitignore
+ M pyproject.toml
+ M src/agenttree/__init__.py
+ M src/agenttree/config.py
+ M src/agenttree/core/artifacts.py
+ M src/agenttree/core/decision_contracts.py
+ M src/agenttree/core/decomposition.py
+ M src/agenttree/core/execution.py
+ M src/agenttree/core/execution_control.py
+ M src/agenttree/core/execution_runtime.py
+ M src/agenttree/core/execution_store.py
+ M src/agenttree/core/final_review.py
+ M src/agenttree/core/operation_journal.py
+ M src/agenttree/core/review.py
+ M src/agenttree/core/root.py
+ M src/agenttree/core/structured_output.py
+ M src/agenttree/core/triage.py
+ M src/agenttree/framework.py
+ M src/agenttree/models/subtask.py
+ M src/agenttree/orchestration/backends/context.py
+ M src/agenttree/orchestration/engine.py
+ M src/agenttree/orchestration/models.py
+ M src/agenttree/providers/_adapter.py
+ M src/agenttree/providers/base.py
+ M src/agenttree/providers/cerebras.py
+ M src/agenttree/providers/compatible.py
+ M src/agenttree/providers/exceptions.py
+ M src/agenttree/providers/gemini.py
+ M src/agenttree/providers/groq.py
+ M src/agenttree/providers/models.py
+ M src/agenttree/providers/ollama.py
+ M src/agenttree/providers/openai.py
+ M src/agenttree/providers/openrouter.py
+ M src/agenttree/providers/traffic.py
+ M src/agenttree/providers/traffic_failure.py
+ M src/agenttree/tools/mcp/tool.py
+ M src/agenttree/tools/runtime.py
+ M tests/test_execution_runtime.py
+ M tests/test_final_review.py
+ M tests/test_framework.py
+ M tests/test_live_output.py
+ M tests/test_manager_collaboration.py
+ M tests/test_protocol_execution_modes.py
+ M tests/test_provider_decisions.py
+ M tests/test_provider_traffic.py
+ M tests/test_qa.py
+ M tests/test_release.py
+ M tests/test_review.py
+ M tests/test_root_runtime.py
+?? docs/local-stabilization.md
+?? src/agenttree/core/candidates.py
+?? src/agenttree/core/context_manager.py
+?? src/agenttree/core/dependencies.py
+?? src/agenttree/core/external_calls.py
+?? src/agenttree/core/manager_output.py
+?? src/agenttree/core/model_recovery.py
+?? src/agenttree/core/planning_context.py
+?? src/agenttree/core/result_integrity.py
+?? src/agenttree/core/review_context.py
+?? src/agenttree/core/routing.py
+?? src/agenttree/core/time_budget.py
+?? src/agenttree/orchestration/delivery.py
+?? src/agenttree/providers/token_budget.py
+?? src/agenttree/providers/traffic_budget.py
+?? tests/fixtures/runtime-delivery-handoff.json
+?? tests/test_adaptive_token_budget.py
+?? tests/test_certification_regressions.py
+?? tests/test_chat_deep_review.py
+?? tests/test_collaborative_delivery.py
+?? tests/test_delivery_finalization.py
+?? tests/test_local_stabilization.py
+?? tests/test_model_recovery.py
+?? tests/test_phase1_stabilization.py
+?? tests/test_phase61_execution.py
+?? tests/test_phase63_tool_runtime.py
+?? tests/test_routing_dependencies.py
+?? tests/test_runtime_rate_limit_recovery.py

@@ -1,0 +1,245 @@
+ Image agenttree-research-edition-backend Building 
+ Image agenttree-research-edition-frontend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.31kB done
+#1 DONE 0.0s
+
+#2 [frontend internal] load build definition from Dockerfile.frontend
+#2 transferring dockerfile: 304B done
+#2 DONE 0.1s
+
+#3 [backend internal] load build definition from Dockerfile.backend
+#3 transferring dockerfile: 984B done
+#3 DONE 0.1s
+
+#4 [backend internal] load metadata for docker.io/library/agenttree-chatfirst-parity-backend:20261216
+#4 DONE 0.1s
+
+#5 [frontend internal] load metadata for docker.io/library/agenttree-chatfirst-ui-polish:20261216-final
+#5 DONE 0.1s
+
+#6 [backend internal] load .dockerignore
+#6 transferring context: 198B done
+#6 DONE 0.1s
+
+#7 [backend internal] load build context
+#7 DONE 0.0s
+
+#8 [frontend internal] load build context
+#8 transferring context: 3.90MB 0.1s done
+#8 DONE 0.2s
+
+#9 [frontend 1/4] FROM docker.io/library/agenttree-chatfirst-ui-polish:20261216-final@sha256:319c17c9bbbf91a43a66afcce094e3c99375562e4e5a58f794128189b690b6dc
+#9 resolve docker.io/library/agenttree-chatfirst-ui-polish:20261216-final@sha256:319c17c9bbbf91a43a66afcce094e3c99375562e4e5a58f794128189b690b6dc 0.1s done
+#9 CACHED
+
+#10 [backend  1/12] FROM docker.io/library/agenttree-chatfirst-parity-backend:20261216@sha256:b8c64b4b559ca48a45006c9c4bf443c76215daf846213dff0992d6b96283ad2e
+#10 resolve docker.io/library/agenttree-chatfirst-parity-backend:20261216@sha256:b8c64b4b559ca48a45006c9c4bf443c76215daf846213dff0992d6b96283ad2e 0.1s done
+#10 CACHED
+
+#11 [backend  2/12] WORKDIR /research/studio
+#11 DONE 0.2s
+
+#7 [backend internal] load build context
+#7 transferring context: 3.59MB 0.1s done
+#7 DONE 0.3s
+
+#12 [backend  3/12] COPY core/ /research/core/
+#12 ...
+
+#13 [frontend 2/4] RUN rm -rf /usr/share/nginx/html/* /etc/nginx/conf.d/*
+#13 DONE 0.4s
+
+#12 [backend  3/12] COPY core/ /research/core/
+#12 DONE 0.2s
+
+#14 [backend  4/12] COPY studio/requirements-base.txt studio/requirements-release-constraints.txt ./
+#14 ...
+
+#15 [frontend 3/4] COPY studio/frontend/dist/ /usr/share/nginx/html/
+#15 DONE 0.2s
+
+#14 [backend  4/12] COPY studio/requirements-base.txt studio/requirements-release-constraints.txt ./
+#14 DONE 0.2s
+
+#16 [frontend 4/4] COPY ops/nginx.conf /etc/nginx/conf.d/default.conf
+#16 DONE 0.1s
+
+#17 [backend  5/12] RUN python -m pip install --no-cache-dir -r requirements-base.txt -c requirements-release-constraints.txt '/research/core[providers,mcp]'
+#17 ...
+
+#18 [frontend] exporting to image
+#18 exporting layers 0.4s done
+#18 exporting manifest sha256:8d4d1a40cbd7b9a624bb68813740af3a7c56cb142a82e69b5668b1353d4de621 0.0s done
+#18 exporting config sha256:4c6bbd9839f0b45f057577e578e4075710e812c64894a0d2d4567acf1a41c68a 0.0s done
+#18 exporting attestation manifest sha256:f818d76e3993857bec56d7269216e401f5b4ef30fb4d6fece30b7b347d623f40 0.0s done
+#18 exporting manifest list sha256:1a775620a860b432b1a6cbf9ae2ac0ba23bc71a597f324f545c0465b862685ae 0.0s done
+#18 naming to docker.io/library/agenttree-research-edition-frontend:latest done
+#18 unpacking to docker.io/library/agenttree-research-edition-frontend:latest 0.1s done
+#18 DONE 0.8s
+
+#19 [frontend] resolving provenance for metadata file
+#19 DONE 0.0s
+
+#17 [backend  5/12] RUN python -m pip install --no-cache-dir -r requirements-base.txt -c requirements-release-constraints.txt '/research/core[providers,mcp]'
+#17 1.704 Processing /research/core
+#17 1.707   Installing build dependencies: started
+#17 3.766   Installing build dependencies: finished with status 'done'
+#17 3.767   Getting requirements to build wheel: started
+#17 4.232   Getting requirements to build wheel: finished with status 'done'
+#17 4.234   Preparing metadata (pyproject.toml): started
+#17 4.686   Preparing metadata (pyproject.toml): finished with status 'done'
+#17 4.690 Requirement already satisfied: fastapi<1,>=0.115 in /usr/local/lib/python3.12/site-packages (from -r requirements-base.txt (line 2)) (0.165.0)
+#17 4.690 Requirement already satisfied: uvicorn<1,>=0.30 in /usr/local/lib/python3.12/site-packages (from uvicorn[standard]<1,>=0.30->-r requirements-base.txt (line 3)) (0.54.0)
+#17 4.691 Requirement already satisfied: pydantic<3,>=2.9 in /usr/local/lib/python3.12/site-packages (from -r requirements-base.txt (line 4)) (2.14.4)
+#17 4.691 Requirement already satisfied: SQLAlchemy<3,>=2.0 in /usr/local/lib/python3.12/site-packages (from -r requirements-base.txt (line 5)) (2.1.9)
+#17 4.692 Requirement already satisfied: alembic<2,>=1.14 in /usr/local/lib/python3.12/site-packages (from -r requirements-base.txt (line 6)) (1.20.1)
+#17 4.692 Requirement already satisfied: cryptography<47,>=44 in /usr/local/lib/python3.12/site-packages (from -r requirements-base.txt (line 7)) (46.0.7)
+#17 4.692 Requirement already satisfied: argon2-cffi<26,>=23.1 in /usr/local/lib/python3.12/site-packages (from -r requirements-base.txt (line 8)) (25.1.0)
+#17 4.693 Requirement already satisfied: httpx<1,>=0.28 in /usr/local/lib/python3.12/site-packages (from -r requirements-base.txt (line 9)) (0.28.1)
+#17 4.693 Requirement already satisfied: psycopg<4,>=3.2 in /usr/local/lib/python3.12/site-packages (from psycopg[binary]<4,>=3.2->-r requirements-base.txt (line 10)) (3.3.9)
+#17 4.694 Requirement already satisfied: pytest<10,>=8 in /usr/local/lib/python3.12/site-packages (from -r requirements-base.txt (line 11)) (9.2.0)
+#17 4.694 Requirement already satisfied: pypdf==6.19.0 in /usr/local/lib/python3.12/site-packages (from -r requirements-base.txt (line 14)) (6.19.0)
+#17 4.704 Requirement already satisfied: starlette>=1.6.0 in /usr/local/lib/python3.12/site-packages (from fastapi<1,>=0.115->-r requirements-base.txt (line 2)) (1.10.0)
+#17 4.705 Requirement already satisfied: anyio>=4.1.0 in /usr/local/lib/python3.12/site-packages (from fastapi<1,>=0.115->-r requirements-base.txt (line 2)) (4.16.0)
+#17 4.706 Requirement already satisfied: typing-extensions>=4.8.0 in /usr/local/lib/python3.12/site-packages (from fastapi<1,>=0.115->-r requirements-base.txt (line 2)) (4.16.0)
+#17 4.706 Requirement already satisfied: typing-inspection>=0.4.2 in /usr/local/lib/python3.12/site-packages (from fastapi<1,>=0.115->-r requirements-base.txt (line 2)) (0.4.5)
+#17 4.706 Requirement already satisfied: annotated-doc>=0.0.2 in /usr/local/lib/python3.12/site-packages (from fastapi<1,>=0.115->-r requirements-base.txt (line 2)) (0.0.7)
+#17 4.707 Requirement already satisfied: opentelemetry-api>=1.44.0 in /usr/local/lib/python3.12/site-packages (from fastapi<1,>=0.115->-r requirements-base.txt (line 2)) (1.45.2)
+#17 4.709 Requirement already satisfied: click>=7.0 in /usr/local/lib/python3.12/site-packages (from uvicorn<1,>=0.30->uvicorn[standard]<1,>=0.30->-r requirements-base.txt (line 3)) (8.5.1)
+#17 4.710 Requirement already satisfied: h11>=0.8 in /usr/local/lib/python3.12/site-packages (from uvicorn<1,>=0.30->uvicorn[standard]<1,>=0.30->-r requirements-base.txt (line 3)) (0.16.0)
+#17 4.713 Requirement already satisfied: annotated-types>=0.6.0 in /usr/local/lib/python3.12/site-packages (from pydantic<3,>=2.9->-r requirements-base.txt (line 4)) (0.8.0)
+#17 4.713 Requirement already satisfied: pydantic-core==2.50.5 in /usr/local/lib/python3.12/site-packages (from pydantic<3,>=2.9->-r requirements-base.txt (line 4)) (2.50.5)
+#17 4.719 Requirement already satisfied: Mako in /usr/local/lib/python3.12/site-packages (from alembic<2,>=1.14->-r requirements-base.txt (line 6)) (1.4.3)
+#17 4.723 Requirement already satisfied: cffi>=2.0.0 in /usr/local/lib/python3.12/site-packages (from cryptography<47,>=44->-r requirements-base.txt (line 7)) (2.1.1)
+#17 4.724 Requirement already satisfied: argon2-cffi-bindings in /usr/local/lib/python3.12/site-packages (from argon2-cffi<26,>=23.1->-r requirements-base.txt (line 8)) (26.2.0)
+#17 4.725 Requirement already satisfied: certifi in /usr/local/lib/python3.12/site-packages (from httpx<1,>=0.28->-r requirements-base.txt (line 9)) (2026.11.20)
+#17 4.726 Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.12/site-packages (from httpx<1,>=0.28->-r requirements-base.txt (line 9)) (1.0.9)
+#17 4.726 Requirement already satisfied: idna in /usr/local/lib/python3.12/site-packages (from httpx<1,>=0.28->-r requirements-base.txt (line 9)) (3.20)
+#17 4.736 Requirement already satisfied: iniconfig>=2 in /usr/local/lib/python3.12/site-packages (from pytest<10,>=8->-r requirements-base.txt (line 11)) (2.3.1)
+#17 4.736 Requirement already satisfied: packaging>=24 in /usr/local/lib/python3.12/site-packages (from pytest<10,>=8->-r requirements-base.txt (line 11)) (26.4)
+#17 4.736 Requirement already satisfied: pluggy<2,>=1.6 in /usr/local/lib/python3.12/site-packages (from pytest<10,>=8->-r requirements-base.txt (line 11)) (1.7.0)
+#17 4.736 Requirement already satisfied: pygments>=2.15 in /usr/local/lib/python3.12/site-packages (from pytest<10,>=8->-r requirements-base.txt (line 11)) (2.21.0)
+#17 4.739 Requirement already satisfied: psycopg-binary==3.3.9 in /usr/local/lib/python3.12/site-packages (from psycopg[binary]<4,>=3.2->-r requirements-base.txt (line 10)) (3.3.9)
+#17 4.742 Requirement already satisfied: httptools>=0.8.0 in /usr/local/lib/python3.12/site-packages (from uvicorn[standard]<1,>=0.30->-r requirements-base.txt (line 3)) (0.9.0)
+#17 4.742 Requirement already satisfied: python-dotenv>=0.13 in /usr/local/lib/python3.12/site-packages (from uvicorn[standard]<1,>=0.30->-r requirements-base.txt (line 3)) (1.2.4)
+#17 4.742 Requirement already satisfied: pyyaml>=5.1 in /usr/local/lib/python3.12/site-packages (from uvicorn[standard]<1,>=0.30->-r requirements-base.txt (line 3)) (6.0.4)
+#17 4.743 Requirement already satisfied: uvloop>=0.15.1 in /usr/local/lib/python3.12/site-packages (from uvicorn[standard]<1,>=0.30->-r requirements-base.txt (line 3)) (0.23.0)
+#17 4.744 Requirement already satisfied: watchfiles>=0.20 in /usr/local/lib/python3.12/site-packages (from uvicorn[standard]<1,>=0.30->-r requirements-base.txt (line 3)) (1.3.0)
+#17 4.744 Requirement already satisfied: websockets>=13.0 in /usr/local/lib/python3.12/site-packages (from uvicorn[standard]<1,>=0.30->-r requirements-base.txt (line 3)) (16.1.1)
+#17 4.745 Requirement already satisfied: mcp<2,>=1.29.1 in /usr/local/lib/python3.12/site-packages (from agenttree==0.2.3rc3) (1.30.0)
+#17 4.746 Requirement already satisfied: google-genai<2,>=1 in /usr/local/lib/python3.12/site-packages (from agenttree==0.2.3rc3) (1.75.0)
+#17 4.747 Requirement already satisfied: ollama<1,>=0.4 in /usr/local/lib/python3.12/site-packages (from agenttree==0.2.3rc3) (0.6.3)
+#17 4.747 Requirement already satisfied: openai<3,>=1.66 in /usr/local/lib/python3.12/site-packages (from agenttree==0.2.3rc3) (2.54.0)
+#17 4.752 Requirement already satisfied: pycparser in /usr/local/lib/python3.12/site-packages (from cffi>=2.0.0->cryptography<47,>=44->-r requirements-base.txt (line 7)) (3.12)
+#17 4.756 Requirement already satisfied: google-auth<3.0.0,>=2.48.1 in /usr/local/lib/python3.12/site-packages (from google-auth[requests]<3.0.0,>=2.48.1->google-genai<2,>=1->agenttree==0.2.3rc3) (2.63.1)
+#17 4.757 Requirement already satisfied: requests<3.0.0,>=2.28.1 in /usr/local/lib/python3.12/site-packages (from google-genai<2,>=1->agenttree==0.2.3rc3) (2.34.2)
+#17 4.757 Requirement already satisfied: tenacity<9.2.0,>=8.2.3 in /usr/local/lib/python3.12/site-packages (from google-genai<2,>=1->agenttree==0.2.3rc3) (9.1.4)
+#17 4.758 Requirement already satisfied: distro<2,>=1.7.0 in /usr/local/lib/python3.12/site-packages (from google-genai<2,>=1->agenttree==0.2.3rc3) (1.9.0)
+#17 4.759 Requirement already satisfied: sniffio in /usr/local/lib/python3.12/site-packages (from google-genai<2,>=1->agenttree==0.2.3rc3) (1.3.1)
+#17 4.767 Requirement already satisfied: httpx-sse>=0.4 in /usr/local/lib/python3.12/site-packages (from mcp<2,>=1.29.1->agenttree==0.2.3rc3) (0.4.3)
+#17 4.767 Requirement already satisfied: jsonschema>=4.20.0 in /usr/local/lib/python3.12/site-packages (from mcp<2,>=1.29.1->agenttree==0.2.3rc3) (4.26.0)
+#17 4.768 Requirement already satisfied: pydantic-settings>=2.5.2 in /usr/local/lib/python3.12/site-packages (from mcp<2,>=1.29.1->agenttree==0.2.3rc3) (2.16.3)
+#17 4.769 Requirement already satisfied: pyjwt>=2.10.1 in /usr/local/lib/python3.12/site-packages (from pyjwt[crypto]>=2.10.1->mcp<2,>=1.29.1->agenttree==0.2.3rc3) (2.15.1)
+#17 4.769 Requirement already satisfied: python-multipart>=0.0.9 in /usr/local/lib/python3.12/site-packages (from mcp<2,>=1.29.1->agenttree==0.2.3rc3) (0.0.34)
+#17 4.770 Requirement already satisfied: sse-starlette>=1.6.1 in /usr/local/lib/python3.12/site-packages (from mcp<2,>=1.29.1->agenttree==0.2.3rc3) (3.7.1)
+#17 4.776 Requirement already satisfied: jiter<1,>=0.10.0 in /usr/local/lib/python3.12/site-packages (from openai<3,>=1.66->agenttree==0.2.3rc3) (0.19.0)
+#17 4.776 Requirement already satisfied: tqdm>4 in /usr/local/lib/python3.12/site-packages (from openai<3,>=1.66->agenttree==0.2.3rc3) (4.70.1)
+#17 4.796 Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.12/site-packages (from Mako->alembic<2,>=1.14->-r requirements-base.txt (line 6)) (3.0.4)
+#17 4.804 Requirement already satisfied: pyasn1-modules>=0.2.1 in /usr/local/lib/python3.12/site-packages (from google-auth<3.0.0,>=2.48.1->google-auth[requests]<3.0.0,>=2.48.1->google-genai<2,>=1->agenttree==0.2.3rc3) (0.4.2)
+#17 4.811 Requirement already satisfied: attrs>=22.2.0 in /usr/local/lib/python3.12/site-packages (from jsonschema>=4.20.0->mcp<2,>=1.29.1->agenttree==0.2.3rc3) (26.1.0)
+#17 4.811 Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /usr/local/lib/python3.12/site-packages (from jsonschema>=4.20.0->mcp<2,>=1.29.1->agenttree==0.2.3rc3) (2025.9.1)
+#17 4.812 Requirement already satisfied: referencing>=0.28.4 in /usr/local/lib/python3.12/site-packages (from jsonschema>=4.20.0->mcp<2,>=1.29.1->agenttree==0.2.3rc3) (0.37.0)
+#17 4.813 Requirement already satisfied: rpds-py>=0.25.0 in /usr/local/lib/python3.12/site-packages (from jsonschema>=4.20.0->mcp<2,>=1.29.1->agenttree==0.2.3rc3) (2026.9.1)
+#17 4.824 Requirement already satisfied: charset_normalizer<4,>=2 in /usr/local/lib/python3.12/site-packages (from requests<3.0.0,>=2.28.1->google-genai<2,>=1->agenttree==0.2.3rc3) (3.5.3)
+#17 4.825 Requirement already satisfied: urllib3<3,>=1.26 in /usr/local/lib/python3.12/site-packages (from requests<3.0.0,>=2.28.1->google-genai<2,>=1->agenttree==0.2.3rc3) (2.8.0)
+#17 4.840 Requirement already satisfied: pyasn1<0.7.0,>=0.6.1 in /usr/local/lib/python3.12/site-packages (from pyasn1-modules>=0.2.1->google-auth<3.0.0,>=2.48.1->google-auth[requests]<3.0.0,>=2.48.1->google-genai<2,>=1->agenttree==0.2.3rc3) (0.6.5)
+#17 4.854 Building wheels for collected packages: agenttree
+#17 4.856   Building wheel for agenttree (pyproject.toml): started
+#17 5.378   Building wheel for agenttree (pyproject.toml): finished with status 'done'
+#17 5.379   Created wheel for agenttree: filename=agenttree-0.2.3rc3-py3-none-any.whl size=222227 sha256=9b9ca1ec4e3717852201999ea290c90d9b5804ddbbb5128aa61dc3ad2007ba18
+#17 5.379   Stored in directory: /tmp/pip-ephem-wheel-cache-rxrnj_xp/wheels/af/4f/8e/a5cce11a3faec4849cd69858f38368cf4dc90b0710f5f48e29
+#17 5.384 Successfully built agenttree
+#17 5.409 Installing collected packages: agenttree
+#17 5.409   Attempting uninstall: agenttree
+#17 5.410     Found existing installation: agenttree 0.2.3rc3
+#17 5.411     Can't uninstall 'agenttree'. No files were found to uninstall.
+#17 5.602 Successfully installed agenttree-0.2.3rc3
+#17 5.602 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#17 5.817 
+#17 5.817 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#17 5.817 [notice] To update, run: pip install --upgrade pip
+#17 DONE 6.0s
+
+#20 [backend  6/12] COPY studio/backend/ ./backend/
+#20 DONE 0.1s
+
+#21 [backend  7/12] COPY studio/alembic/ ./alembic/
+#21 DONE 0.1s
+
+#22 [backend  8/12] COPY studio/alembic.ini ./alembic.ini
+#22 DONE 0.1s
+
+#23 [backend  9/12] COPY ops/bootstrap.py /research/ops/bootstrap.py
+#23 DONE 0.1s
+
+#24 [backend 10/12] COPY research/cases/ /research/experiments/cases/
+#24 DONE 0.1s
+
+#25 [backend 11/12] COPY research/scripts/ /research/experiments/scripts/
+#25 DONE 0.1s
+
+#26 [backend 12/12] RUN mkdir -p /research-storage/artifacts /workspace
+#26 DONE 0.2s
+
+#27 [backend] exporting to image
+#27 exporting layers
+#27 exporting layers 1.2s done
+#27 exporting manifest sha256:205c0195b23c778964761b325c640eaeb96b45fd1ff694a21bb28ca384f4b3ed 0.0s done
+#27 exporting config sha256:782d2f2ec2818b34da4fb2938548291af573b2137c0c3578286d556d896beeda 0.0s done
+#27 exporting attestation manifest sha256:76115da417ea91971cf7bf388265b1be4cef3b5e77d0c1cc276c323b4d0a8569 0.0s done
+#27 exporting manifest list sha256:87302f4fb2af933d57141bbe163bc2f2d1fdab76c7e0a7135476bbfeddad2628
+#27 exporting manifest list sha256:87302f4fb2af933d57141bbe163bc2f2d1fdab76c7e0a7135476bbfeddad2628 0.0s done
+#27 naming to docker.io/library/agenttree-research-edition-backend:latest done
+#27 unpacking to docker.io/library/agenttree-research-edition-backend:latest
+#27 unpacking to docker.io/library/agenttree-research-edition-backend:latest 0.4s done
+#27 DONE 1.8s
+
+#28 [backend] resolving provenance for metadata file
+#28 DONE 0.0s
+ Image agenttree-research-edition-backend Built 
+ Image agenttree-research-edition-frontend Built 
+ Network agenttree-research-edition_default Creating 
+ Volume agenttree-research-edition_research-db Creating 
+ Volume agenttree-research-edition_research-runtime Creating 
+ Volume agenttree-research-edition_research-db Creating 
+ Network agenttree-research-edition_default Creating 
+ Volume agenttree-research-edition_research-runtime Creating 
+ Volume agenttree-research-edition_research-db Created 
+ Volume agenttree-research-edition_research-db Created 
+ Volume agenttree-research-edition_research-runtime Created 
+ Volume agenttree-research-edition_research-runtime Created 
+ Network agenttree-research-edition_default Created 
+ Network agenttree-research-edition_default Created 
+ Container agenttree-research-edition-research-db-1 Creating 
+ Container agenttree-research-edition-research-db-1 Created 
+ Container agenttree-research-edition-backend-1 Creating 
+ Container agenttree-research-edition-backend-1 Created 
+ Container agenttree-research-edition-frontend-1 Creating 
+ Container agenttree-research-edition-frontend-1 Created 
+ Container agenttree-research-edition-research-db-1 Starting 
+ Container agenttree-research-edition-research-db-1 Started 
+ Container agenttree-research-edition-research-db-1 Waiting 
+ Container agenttree-research-edition-research-db-1 Healthy 
+ Container agenttree-research-edition-backend-1 Starting 
+ Container agenttree-research-edition-backend-1 Started 
+ Container agenttree-research-edition-backend-1 Waiting 
+ Container agenttree-research-edition-backend-1 Healthy 
+ Container agenttree-research-edition-frontend-1 Starting 
+ Container agenttree-research-edition-frontend-1 Started 
+ Container agenttree-research-edition-backend-1 Waiting 
+ Container agenttree-research-edition-frontend-1 Waiting 
+ Container agenttree-research-edition-research-db-1 Waiting 
+ Container agenttree-research-edition-research-db-1 Healthy 
+ Container agenttree-research-edition-frontend-1 Healthy 
+ Container agenttree-research-edition-backend-1 Healthy 

@@ -1,0 +1,49 @@
+Browser tab: 3, Title: "AgentTree Research Edition", URL: "http://127.0.0.1:5198/chat?layout=chat-first".
+1 AXWebArea AgentTree Research Edition, URL: 127.0.0.1:5198/chat?layout=chat-first
+	2 container
+		3 link Description: Skip to content, Value: 127.0.0.1:5198/chat?layout=chat-first#studio-main
+		4 container Product navigation
+			5 link Description: Research Edition, Value: 127.0.0.1:5198/chat
+			6 container
+				7 link Description: New chat, Value: 127.0.0.1:5198/chat
+				8 link Description: Conversations, Value: 127.0.0.1:5198/chat?panel=history
+				9 link Description: Multi-Agent, Value: 127.0.0.1:5198/trees
+				10 link Description: Capabilities, Value: 127.0.0.1:5198/capabilities
+				11 link Description: Providers & models, Value: 127.0.0.1:5198/providers
+				12 link Description: Settings, Value: 127.0.0.1:5198/preferences
+				13 button (collapsed) Advanced, Secondary Actions: Expand
+					14 text Advanced
+		15 button Product navigation
+		16 text Chat Learning: Disabled
+		17 pop up button (collapsed, settable) Description: Language, Value: English, Secondary Actions: Expand
+			18 menu
+				19 (selected) English
+				20 ไทย
+		21 link Description: Account, Value: 127.0.0.1:5198/account
+		22 container Chat
+			23 container
+				24 button (collapsed) Description: Chat history, Secondary Actions: Expand
+				25 text New chat
+			26 container Conversation
+				27 container
+					28 heading What would you like to work on?, Value: 1
+						29 text What would you like to work on?
+					30 text Start with a message. AgentTree can bring in a team when the work calls for one.
+					31 button Summarize something
+					32 button Explain simply
+					33 button Make a plan
+			34 container
+				35 pop up button (collapsed, settable) Description: Primary Assistant model, Value: Automatic model, Secondary Actions: Expand
+					36 menu
+						37 (selected) Automatic model
+						38 qwen3-fast-instruct:latest · Local
+				39 button (disabled) Use as default
+				40 container
+					41 text entry area (settable) Your message
+					42 button Description: Attach files, Help: Up to 3 files · 50 MB total per message
+					43 checkbox Description: Dictate a message, Value: 0
+					44 button (collapsed) Description: Team and execution options, Secondary Actions: Expand
+					45 button (disabled) Send message
+				46 text Enter to send · Shift + Enter for a new line
+
+The focused UI element is 1 AXWebArea AgentTree Research Edition, URL: 127.0.0.1:5198/chat?layout=chat-first

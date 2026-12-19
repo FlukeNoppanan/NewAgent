@@ -1,0 +1,10 @@
+{
+  "core": {
+    "source": "/home/fluke/Agentree/Agenttree Core",
+    "head": "2c29d33e734b71454e5a76f3c715c1d461ed4e59"
+  },
+  "studio": {
+    "source": "/home/fluke/Agentree/Agenttree-Studio",
+    "head": "627eeb90ca09351ea165e08e573226d3d314ce1b"
+  }
+}
